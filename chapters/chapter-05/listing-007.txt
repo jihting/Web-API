@@ -1,1 +1,0 @@
-GET collection  →  GET item  →  POST item  →  PUT/PATCH item  →  DELETE item

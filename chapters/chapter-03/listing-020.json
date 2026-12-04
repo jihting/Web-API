@@ -1,7 +1,0 @@
-{
-  "error": {
-    "code": "ARTICLE_NOT_FOUND",
-    "message": "The requested article could not be found.",
-    "details": []
-  }
-}

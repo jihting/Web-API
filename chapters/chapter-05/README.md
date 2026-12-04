@@ -1,27 +1,19 @@
 # Chapter 5 — Building a REST API with Node.js and Koa
 
-Verbatim book listings, in reading order. Each file is a separate listing; examples may be fragments, expected output, deliberate mistakes, or alternatives. They are not combined into an application. Refer to the book for explanation and execution context.
+Source code and configuration from this chapter, preserved verbatim. Each file is a separate example or fragment; filenames follow book order.
 
-| Listing | Language / format | Book section | Editable source lines |
-|---|---|---|---|
-| [listing-001.js](listing-001.js) | js | The Basic Idea | 75–89 |
-| [listing-002.js](listing-002.js) | js | Koa uses middleware | 109–112 |
-| [listing-003.js](listing-003.js) | js | The context object controls the response | 124–136 |
-| [listing-004.txt](listing-004.txt) | text | Routes should express resource design | 146–150 |
-| [listing-005.txt](listing-005.txt) | text | Separate route handling from data handling | 160–167 |
-| [listing-006.js](listing-006.js) | js | In-memory data is a teaching shortcut | 181–181 |
-| [listing-007.txt](listing-007.txt) | text | Start with read routes before write routes | 204–204 |
-| [listing-008.js](listing-008.js) | js | Body parsing is separate from routing | 216–216 |
-| [listing-009.js](listing-009.js) | js | Environment configuration belongs at the edge | 230–230 |
-| [listing-010.js](listing-010.js) | js | Configuration should not be buried in code | 244–245 |
-| [listing-011.js](listing-011.js) | js | Worked Example: ArticleHub | 255–268 |
-| [listing-012.js](listing-012.js) | js | Worked Example: ArticleHub | 274–280 |
-| [listing-013.js](listing-013.js) | js | Worked Example: ArticleHub | 286–303 |
-| [listing-014.js](listing-014.js) | js | Annotated Code or Design Walkthrough | 319–331 |
-| [listing-015.js](listing-015.js) | js | Copy | 354–357 |
-| [listing-016.js](listing-016.js) | js | Modify | 379–385 |
-| [listing-017.txt](listing-017.txt) | text | Professional Practice | 443–450 |
-| [listing-018.json](listing-018.json) | json | Use consistent response shapes early | 490–490 |
-| [listing-019.json](listing-019.json) | json | Use consistent response shapes early | 496–501 |
-
-Editable source: `manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md`. Source line numbers refer to that file. File hashes and the source mapping are recorded in the root `listing-manifest.json`.
+| File | Book section |
+|---|---|
+| [01-minimal-koa-server.js](01-minimal-koa-server.js) | The Basic Idea |
+| [02-request-logging.js](02-request-logging.js) | Koa uses middleware |
+| [03-article-detail.js](03-article-detail.js) | The context object controls the response |
+| [06-get-all-articles.js](06-get-all-articles.js) | In-memory data is a teaching shortcut |
+| [08-request-body.js](08-request-body.js) | Body parsing is separate from routing |
+| [09-port.js](09-port.js) | Environment configuration belongs at the edge |
+| [10-configured-port.js](10-configured-port.js) | Configuration should not be buried in code |
+| [11-sample-articles.js](11-sample-articles.js) | Worked Example: ArticleHub |
+| [12-article-model.js](12-article-model.js) | Worked Example: ArticleHub |
+| [13-article-routes.js](13-article-routes.js) | Worked Example: ArticleHub |
+| [14-detail-route.js](14-detail-route.js) | Annotated Code or Design Walkthrough |
+| [15-list-route.js](15-list-route.js) | Copy |
+| [16-status-route.js](16-status-route.js) | Modify |

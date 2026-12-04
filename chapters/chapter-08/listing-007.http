@@ -1,3 +1,0 @@
-POST /api/v1/articles
-Authorization: Bearer eyJhbG...
-Content-Type: application/json

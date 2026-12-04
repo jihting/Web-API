@@ -1,8 +1,0 @@
-{
-  "token": "eyJhbGciOi...teaching-example",
-  "user": {
-    "id": 7,
-    "name": "Nora Ahmed",
-    "role": "editor"
-  }
-}

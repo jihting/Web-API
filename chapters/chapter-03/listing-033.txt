@@ -1,7 +1,0 @@
-GET    /api/v1/articles
-POST   /api/v1/articles
-GET    /api/v1/articles/{articleId}
-PATCH  /api/v1/articles/{articleId}
-DELETE /api/v1/articles/{articleId}
-GET    /api/v1/articles/{articleId}/comments
-POST   /api/v1/articles/{articleId}/comments

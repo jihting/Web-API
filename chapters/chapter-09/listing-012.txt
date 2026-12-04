@@ -1,4 +1,0 @@
-GET  /api/v1/articles
-GET  /api/v1/articles/:id
-POST /api/v1/auth/login
-POST /api/v1/articles

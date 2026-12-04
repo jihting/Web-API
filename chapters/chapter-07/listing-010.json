@@ -1,3 +1,0 @@
-{
-  "error": "SQL error near SELECT * FROM users WHERE email = ... in /srv/app/models/user.js"
-}

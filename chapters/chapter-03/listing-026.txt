@@ -1,3 +1,0 @@
-GET /api/v1/comments/{commentId}
-PATCH /api/v1/comments/{commentId}
-DELETE /api/v1/comments/{commentId}

@@ -1,2 +1,0 @@
-POST /api/v1/articles/42/cover-image
-Content-Type: multipart/form-data

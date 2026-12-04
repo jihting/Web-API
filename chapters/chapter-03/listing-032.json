@@ -1,7 +1,0 @@
-{
-  "error": {
-    "code": "ARTICLE_NOT_FOUND",
-    "message": "The article for this comment could not be found.",
-    "details": []
-  }
-}

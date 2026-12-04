@@ -1,8 +1,0 @@
-GET  /api/v1/articles?limit=20&offset=0&category=security&sort=createdAt&direction=desc
-GET  /api/v1/articles/42
-GET  /api/v1/articles/42/comments?limit=20&offset=0
-POST /api/v1/articles/42/comments
-POST /api/v1/articles/42/cover-image
-GET  /api/v1/files/18
-GET  /api/v1/categories
-GET  /api/v1/articles?search=api
