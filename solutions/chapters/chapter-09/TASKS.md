@@ -1,5 +1,4 @@
-# Chapter 9 reader-task inventory (before implementation)
-Authority: manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md, read all 780 lines.
+# Chapter 9 reader-task mapping
 
 - Complete Vue3/Vite scaffold (91–120), ArticleCard, API client/JSON parsing, list loading/empty/error, detail routing, login, Pinia auth, create draft form and navigation (122–663).
 - Copy/Run (665–669): runnable read-only list and inspect method/URL/status/body/timing.

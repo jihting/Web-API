@@ -124,8 +124,6 @@ The EXIT trap removes only its own container **and anonymous volume**, plus the 
 
 ## Reader-task inventory and verification map
 
-Authority: `/home/jt/WebAPI/manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md`, SHA-256 `98dd72acc0bcbf1f86a704a7939dbf9d7f80f5a7e3faed4f253ea964027f3ebb`. All 630 lines read before coding.
-
 | Source task | Solution | Executed test |
 |---|---|---|
 | Core inline pool, parameterisation, async reads, CRUD, pagination (111–330) | `src/db.js`, `src/model.js`, `src/input.js`, `src/app.js` | `unit.test.js`; all six integration subtests |

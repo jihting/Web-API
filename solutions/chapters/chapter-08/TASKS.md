@@ -1,5 +1,4 @@
-# Chapter 8 reader-task inventory (before implementation)
-Authority: manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md, read all 592 lines.
+# Chapter 8 reader-task mapping
 
 - Worked/annotated examples (175–324): complete registration, login, password hashing, JWT signing/verifyToken, authenticated create, missing-record guard, ownership/admin guard and unfinished update logic.
 - Copy/Run (328–346): executable protected POST with/without bearer credentials.

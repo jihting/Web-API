@@ -17,8 +17,6 @@ npm run build
 
 ## Exact task coverage
 
-Source: `manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md`.
-
 | Section/task | Solution | Test coverage (`test/solutions.test.js`) |
 | --- | --- | --- |
 | Core Concepts: arrays, functions, modules, promises, errors, JSON and configuration (lines 206–419) | `src/articles.js`, imports in `src/demo.js` | strict find/missing ID; required-title rejection; Promise/await; JSON syntax/null/undefined; missing configuration and port boundaries |

@@ -16,8 +16,6 @@ Read `design.json` in an editor to inspect the design. `build` syntax-checks the
 
 ## Task map
 
-Source: `manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md`.
-
 | Exact section/task | Solution | Checks |
 | --- | --- | --- |
 | Copy → Run → Inspect → Modify → Explain (576–615): direct single comment endpoint | `design.json` → `directComment`; explanation below | direct-comment static test |

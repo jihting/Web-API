@@ -1,6 +1,6 @@
 # Chapter 8 — completed security solutions
 
-Independent runnable teaching reconstruction, **not a verbatim listing replacement or production identity service**. Originals under `chapters/` and the manuscripts are unchanged. `TASKS.md` records the full reader-task inventory and source line ranges before implementation.
+Independent runnable sample solution for Chapter 8. The original listings remain unchanged under `chapters/`. See `TASKS.md` for the reader-task mapping and the boundaries below before adapting this local teaching example.
 
 ## Run (Node 22.12 or newer)
 
@@ -48,18 +48,18 @@ curl -i -X DELETE http://127.0.0.1:3000/api/v1/articles/1 -H "Authorization: Bea
 | Modify delete rule | DELETE is administrator-only, 204 on success | Owner forbidden, admin success, missing 404 and subsequent public read 404 |
 | Portfolio/security planning | Policy table below, admin-only user list | User list denies unauthenticated/non-admin; public user output never contains hashes |
 | Expiry / role changes | 15-minute expiry, no refresh; check current server role on every request | Expired token rejected and stale author claim cannot bypass reader role |
-| Inspect/Explain/Try It Yourself | Answers/table below (conceptual tasks) | Rules are also executed by negative HTTP tests |
+| Inspect/Explain/Try It Yourself | Answers/table below (conceptual tasks) | `test/planning.test.js` checks the three selected README endpoints return 401 without login and 403 for a reader, preserving state; broader negative HTTP tests check the remaining rules |
 
 ## Policy table / Try It Yourself solution
 
-These are explicit example decisions, not universal rules. The first three rows solve the three-endpoint planning exercise. All paths have prefix `/api/v1`.
+These are explicit example decisions, not universal rules. The three protected endpoints POST /articles, PUT /articles/:id and DELETE /articles/:id solve the three-endpoint planning exercise: each has a possible 401 case and a possible 403 case. The remaining rows provide additional policy examples. All paths have prefix `/api/v1`.
 
 | Endpoint | Public/protected; role | Ownership | Possible 401 | Possible 403 | Rationale |
 |---|---|---|---|---|---|
-| GET /articles | Public, published only unless authenticated owner/admin | Drafts visible only to owner/admin | N/A: public list needs no identity | N/A: private entries are excluded | Public summaries do not require login |
 | POST /articles | Protected; author/admin | Server assigns authenticated user ID | Missing/invalid/expired token | Reader account | Prevent anonymous/spoofed creation |
 | PUT /articles/:id | Protected; author/admin | Owner or admin | Missing/invalid/expired token | Other author or reader | Login must not allow editing others' work |
-| DELETE /articles/:id | Protected; admin | Admin may delete any article | Missing token | Ordinary author, including owner | Deletion is deliberately reserved for administrators |
+| DELETE /articles/:id | Protected; admin | Admin may delete any article | Missing/invalid/expired token | Ordinary author, including owner | Deletion is deliberately reserved for administrators |
+| GET /articles | Public, published only unless authenticated owner/admin | Drafts visible only to owner/admin | N/A: public list needs no identity | N/A: private entries are excluded | Public summaries do not require login |
 | GET /users | Protected; admin | None | Missing token | Ordinary author | Avoid exposing account lists to ordinary clients |
 | GET /articles/:id | Published public; draft protected | Draft owner/admin | Anonymous draft request | Other author's draft | Do not publish unfinished private content |
 
@@ -77,4 +77,4 @@ Registration accepts `{email,password,displayName}`. Login accepts `{email,passw
 
 This sample intentionally does not implement persistence, refresh rotation, password reset, rate limits, production monitoring or server-side JWT revocation. Logout at a client only discards its token: a copied token remains valid until expiry. HTTPS and managed secrets are required for deployment; loopback HTTP here is for synthetic local exercises only. Password hash records stay in the server process and never appear in API output. Production account enumeration/timing resistance and concurrent registration uniqueness need additional controls/database constraints.
 
-Verified with Node 22.22.3: `npm ci`, `npm test` (5 test cases with multiple HTTP assertions), `npm run build`, `npm audit` (0 vulnerabilities at verification time).
+Verified with Node 22.22.3: `npm ci`, `npm test` (6 test cases with multiple HTTP assertions), `npm run build`, `npm audit` (0 vulnerabilities at verification time).

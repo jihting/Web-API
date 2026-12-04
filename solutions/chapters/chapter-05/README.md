@@ -16,8 +16,6 @@ Stop with Ctrl-C. Data resets when the process restarts. Tests listen on ephemer
 
 ## Reader-task coverage
 
-Authority: [complete Chapter 5](../../../../manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md) in the adjacent manuscript checkout. Source SHA-256 `a6af1475c0e7632dbff66a0946be526d80e1f4a3527ba769f7a2551d2d27857a`; all 627 lines read. The manuscript is not distributed inside this repository; that link describes the author's checkout.
-
 | Source task | Implementation | Executed verification (`test/http.test.js`) |
 |---|---|---|
 | Basic Idea/Core Concepts and worked/annotated incomplete app (56–346): wire Koa, version prefix, body parsing, model and HTTP responses | `src/app.js`, `src/routes/articleRoutes.js`, `src/controllers/articleController.js`, `src/models/articleModel.js` | `collection, item, status and alternate books resource`; HTTP CRUD test |

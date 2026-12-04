@@ -17,8 +17,6 @@ npm test
 
 ## Source/task coverage
 
-Authority: `manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md`.
-
 | Exact section/task | Solution | Tests in `test/solutions.test.js` |
 | --- | --- | --- |
 | Worked Example / Annotated Code or Design Walkthrough (419–597): list/create/detail articles, input/output schemas, parameters and responses | `articlehub.openapi.json` article operations | full-document/reference validation; every request/response example; required fields/type checks |

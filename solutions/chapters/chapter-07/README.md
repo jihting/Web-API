@@ -16,8 +16,6 @@ Stop with Ctrl-C; articles are reset on restart. API tests use ephemeral loopbac
 
 ## Complete reader-task map
 
-Authority: `/home/jt/WebAPI/manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md`, SHA-256 `deb63095c45cc1e1c8d8ca7e35b17ae9eff81321d558d853e8c2d3bbeb136d09`; all 646 lines read before implementation.
-
 | Source task | Implementation | Executed tests in `test/validation.test.js` |
 |---|---|---|
 | Inline schemas, compile-once Ajv, formatting and middleware (89–249, 427–483) | `src/schemas.js`, `src/validation.js`, route composition in `src/app.js` | schema Copy/Run; HTTP create/update matrix |

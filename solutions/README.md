@@ -29,6 +29,8 @@ Chapter 9 supplies a standalone local fixture API, so it can run without another
 
 ## What is included
 
+These solutions cover coding and structured-design activities; they do not provide a complete answer key for every review or reflection question.
+
 Solutions complete or extend the book examples rather than preserving incomplete code verbatim. The chapter READMEs identify the relevant reader tasks, implementation choices and checks. Chapters 1 and 3 primarily contain structured design answers. Reflective questions do not require artificial applications; Chapter 12 includes worked evaluation and deployment documents where the task asks for them.
 
 Tests cover successful requests, invalid input, authentication/authorisation failures, boundary values and preserved state after rejected writes. Chapter 9 also includes a browser smoke script; Chapter 11 includes executable mutation and cleanup-isolation exercises. Setup commands and validation boundaries are documented per chapter. No cloud deployment is implied by the local tests.
