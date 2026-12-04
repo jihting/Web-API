@@ -1,0 +1,7 @@
+CREATE TABLE fixture_owner(marker VARCHAR(64) NOT NULL);
+CREATE TABLE users(id INT PRIMARY KEY, name VARCHAR(200) NOT NULL, role VARCHAR(16) NOT NULL CHECK(role IN ('editor','reader')));
+CREATE TABLE articles(id INT PRIMARY KEY AUTO_INCREMENT,title VARCHAR(200) NOT NULL,body MEDIUMTEXT NOT NULL,status VARCHAR(16) NOT NULL CHECK(status IN ('draft','published','archived')),author_id INT NOT NULL,created_at VARCHAR(32) NOT NULL,FOREIGN KEY(author_id) REFERENCES users(id));
+CREATE TABLE categories(id INT PRIMARY KEY,slug VARCHAR(100) UNIQUE NOT NULL,name VARCHAR(200) NOT NULL);
+CREATE TABLE article_categories(article_id INT NOT NULL,category_id INT NOT NULL,PRIMARY KEY(article_id,category_id),FOREIGN KEY(article_id) REFERENCES articles(id),FOREIGN KEY(category_id) REFERENCES categories(id));
+CREATE TABLE comments(id INT PRIMARY KEY AUTO_INCREMENT,article_id INT NOT NULL,author_id INT NOT NULL,body TEXT NOT NULL,status VARCHAR(16) NOT NULL DEFAULT 'approved',deleted_at VARCHAR(32),deleted_by INT,FOREIGN KEY(article_id) REFERENCES articles(id),FOREIGN KEY(author_id) REFERENCES users(id),FOREIGN KEY(deleted_by) REFERENCES users(id));
+CREATE TABLE files(id INT PRIMARY KEY AUTO_INCREMENT,article_id INT NOT NULL,uploaded_by INT NOT NULL,filename VARCHAR(200) NOT NULL,storage_key VARCHAR(100) NOT NULL UNIQUE,mime_type VARCHAR(100) NOT NULL,size_bytes INT NOT NULL,checksum VARCHAR(64) NOT NULL,alt_text TEXT NOT NULL,status VARCHAR(16) NOT NULL DEFAULT 'active',FOREIGN KEY(article_id) REFERENCES articles(id),FOREIGN KEY(uploaded_by) REFERENCES users(id));

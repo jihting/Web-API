@@ -1,0 +1,18 @@
+{
+  "name": "articlehub-operations-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "rehearse": "node scripts/rehearse.js",
+    "logs": "node scripts/analyse-logs.js"
+  },
+  "dependencies": {
+    "koa": "3.2.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "webapi-chapter-03-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check test/solutions.test.js"
+  }
+}

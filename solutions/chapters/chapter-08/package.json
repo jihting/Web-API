@@ -1,0 +1,20 @@
+{
+  "name": "articlehub-chapter-08-solutions",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "build": "node --check src/app.js && node --check src/server.js"
+  },
+  "dependencies": {
+    "@koa/bodyparser": "^6.0.0",
+    "@koa/router": "^15.7.1",
+    "bcryptjs": "^3.0.2",
+    "jsonwebtoken": "^9.0.2",
+    "koa": "^3.0.1"
+  }
+}

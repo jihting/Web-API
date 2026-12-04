@@ -26,6 +26,10 @@ Each chapter README maps descriptive filenames to book sections. Chapters 1 and 
 
 Examples remain separate; partial snippets depend on the surrounding book context. They have not been expanded into a complete application.
 
+## Reader-task solutions
+
+Completed, tested sample solutions are in [solutions/](solutions/), organised by chapter. They extend the book’s examples; the source listings above remain verbatim. Each solution chapter includes its own setup, task mapping and tests.
+
 ## Licence
 
 The code and repository documentation are licensed under the [MIT licence](LICENSE), copyright © 2026 Jeffrey Ting. The book’s prose, illustrations and cover are excluded.

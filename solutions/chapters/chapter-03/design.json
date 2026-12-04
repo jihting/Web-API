@@ -1,0 +1,77 @@
+{
+  "resources": [
+    "events",
+    "venues",
+    "registrations"
+  ],
+  "operations": [
+    {
+      "method": "GET",
+      "path": "/api/v1/events",
+      "success": 200,
+      "safe": true,
+      "idempotent": true,
+      "authentication": false
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/events",
+      "success": 201,
+      "safe": false,
+      "idempotent": false,
+      "authentication": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/events/{eventId}",
+      "success": 200,
+      "safe": true,
+      "idempotent": true,
+      "authentication": false
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/events/{eventId}",
+      "success": 200,
+      "safe": false,
+      "idempotent": true,
+      "authentication": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/events/{eventId}",
+      "success": 204,
+      "safe": false,
+      "idempotent": true,
+      "authentication": true
+    }
+  ],
+  "createRequest": {
+    "title": "Repair workshop",
+    "startsAt": "2026-07-11T14:00:00Z",
+    "venueId": 2
+  },
+  "createdResponse": {
+    "id": 42,
+    "title": "Repair workshop",
+    "startsAt": "2026-07-11T14:00:00Z",
+    "venueId": 2
+  },
+  "createdHeaders": {
+    "Content-Type": "application/json",
+    "Location": "/api/v1/events/42"
+  },
+  "missingResponse": {
+    "error": {
+      "code": "EVENT_NOT_FOUND",
+      "message": "The requested event could not be found.",
+      "details": []
+    }
+  },
+  "directComment": {
+    "method": "GET",
+    "path": "/api/v1/comments/{commentId}",
+    "success": 200,
+    "missing": 404
+  }
+}

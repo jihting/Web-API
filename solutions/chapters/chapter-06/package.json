@@ -1,0 +1,16 @@
+{
+  "name": "articlehub-chapter-06-solutions",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/unit.test.js",
+    "test:integration": "bash scripts/private-mysql.sh"
+  },
+  "dependencies": {
+    "koa": "3.2.1",
+    "@koa/router": "15.5.0",
+    "koa-bodyparser": "4.4.1",
+    "mysql2": "3.26.1"
+  }
+}

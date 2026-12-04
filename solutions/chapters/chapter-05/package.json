@@ -1,0 +1,14 @@
+{
+  "name": "articlehub-chapter-05-solutions",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "koa": "3.2.1",
+    "@koa/router": "15.5.0",
+    "koa-bodyparser": "4.4.1"
+  }
+}
