@@ -1,0 +1,4036 @@
+{
+  "book": "Principles and Practice of Web API Development.md",
+  "book_sha256": "538f970568117479ef65f93460a26903d4dcaf23997b92a22f23d02124e5966f",
+  "policy": "Listing bodies are copied byte-for-byte from the fenced editable manuscript sources. Each is matched in chapter order against the assembled book after removal of Markdown punctuation escapes and whitespace only.",
+  "sources": [
+    {
+      "path": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "sha256": "8e6f9496703e9074c73ddfca96925f7abd83a8223520a37c206d02c426e4e041"
+    },
+    {
+      "path": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "sha256": "2388b3887b492c1e56d261b642cc9c166dce63869090e8d3db6d8f468105b25b"
+    },
+    {
+      "path": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "sha256": "b44238f17077e32d5f3630c25fea3a2ec98fd634f3ea5b4e77fccbc5fb6f272a"
+    },
+    {
+      "path": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "sha256": "3e58adf8b8eefe9081fef4f39844b3914625f373e2ff4e4a1a44d091891372b8"
+    },
+    {
+      "path": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "sha256": "a6af1475c0e7632dbff66a0946be526d80e1f4a3527ba769f7a2551d2d27857a"
+    },
+    {
+      "path": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "sha256": "98dd72acc0bcbf1f86a704a7939dbf9d7f80f5a7e3faed4f253ea964027f3ebb"
+    },
+    {
+      "path": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "sha256": "deb63095c45cc1e1c8d8ca7e35b17ae9eff81321d558d853e8c2d3bbeb136d09"
+    },
+    {
+      "path": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "sha256": "8f9e98dd95f2cf0206a19a4ead55d19646a060e66b3bf4559632d7587c685f2c"
+    },
+    {
+      "path": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "sha256": "0e977d984efb2aa86fb55ed87a3dba54773c35a933c7b4765bb7b8f29b455428"
+    },
+    {
+      "path": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "sha256": "1596ee1eccc2e79da32102b9428706f4b0a47d473091c3c44a1a8b21e4d94ffa"
+    },
+    {
+      "path": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "sha256": "cc63e06ce0087c5bc8b085ffa21a59d34efa5da6519a02ab872ff45d224d2ebd"
+    },
+    {
+      "path": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "sha256": "2451d161822bf346da114dad23edb3d4a44faeb4cd86dc3491b5670b88cfc977"
+    },
+    {
+      "path": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "sha256": "50cfa7ada12d35af6bddd9483f8846c2c94c4c88531dc09bdf1412b922ffd2ee"
+    }
+  ],
+  "listings": [
+    {
+      "chapter": 1,
+      "listing": 1,
+      "path": "chapters/chapter-01/listing-001.txt",
+      "language": "text",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        93,
+        93
+      ],
+      "bytes": 21,
+      "sha256": "7cafb849445553e07446453df276a9906cec69bad4271879d8d8a08ad8ab0c12",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 2,
+      "path": "chapters/chapter-01/listing-002.json",
+      "language": "json",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        99,
+        112
+      ],
+      "bytes": 293,
+      "sha256": "0019d2885a0b52472b9b60bb07861f5aad6f9758720461c5adce40ed59b732ef",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 3,
+      "path": "chapters/chapter-01/listing-003.json",
+      "language": "json",
+      "section": "JSON is a common representation format",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        183,
+        187
+      ],
+      "bytes": 68,
+      "sha256": "6d1f252a0eef072d2ba878ae271304a920ceca34f463618cce8dcd5c4f587679",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 4,
+      "path": "chapters/chapter-01/listing-004.json",
+      "language": "json",
+      "section": "JSON is a common representation format",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        193,
+        196
+      ],
+      "bytes": 86,
+      "sha256": "8fc51be4954e11378242b96aec19d4e4bf216460ddef6459f8b6fcf4b20b044a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 5,
+      "path": "chapters/chapter-01/listing-005.txt",
+      "language": "text",
+      "section": "Resources give APIs structure",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        217,
+        221
+      ],
+      "bytes": 129,
+      "sha256": "a04dbe4a7a73dd441e7ca267c554e60e3ae1afb53b3eec704b32b895f7fe8309",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 6,
+      "path": "chapters/chapter-01/listing-006.json",
+      "language": "json",
+      "section": "APIs are contracts, not just conveniences",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        300,
+        300
+      ],
+      "bytes": 44,
+      "sha256": "fd8515307d758e0c3e250f3b88a13e60e5f7e7fec04c2d618719436d6bcc2f96",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 7,
+      "path": "chapters/chapter-01/listing-007.txt",
+      "language": "text",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        320,
+        320
+      ],
+      "bytes": 21,
+      "sha256": "7cafb849445553e07446453df276a9906cec69bad4271879d8d8a08ad8ab0c12",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 8,
+      "path": "chapters/chapter-01/listing-008.http",
+      "language": "http",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        326,
+        327
+      ],
+      "bytes": 47,
+      "sha256": "f9320ade91e418ed71ea9a592745cc7554bf7f4ca5f0579583955bb986a24d75",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 9,
+      "path": "chapters/chapter-01/listing-009.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        331,
+        346
+      ],
+      "bytes": 420,
+      "sha256": "80d82c8160e5e867a7bc79c475910f4de31f629d94af4efc9a85b381e1cb80c1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 10,
+      "path": "chapters/chapter-01/listing-010.txt",
+      "language": "text",
+      "section": "Annotated Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        368,
+        368
+      ],
+      "bytes": 21,
+      "sha256": "7cafb849445553e07446453df276a9906cec69bad4271879d8d8a08ad8ab0c12",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 11,
+      "path": "chapters/chapter-01/listing-011.json",
+      "language": "json",
+      "section": "Annotated Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        379,
+        385
+      ],
+      "bytes": 192,
+      "sha256": "3e083399f3cd98bb8285ee61baf85995e467876b0243407f05935efde62f6928",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 12,
+      "path": "chapters/chapter-01/listing-012.json",
+      "language": "json",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        403,
+        410
+      ],
+      "bytes": 177,
+      "sha256": "e932aeabdf3f8fe2fc06c2f2689dcfe28f327f95a194fd27c8edb12358ba9891",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 1,
+      "listing": 13,
+      "path": "chapters/chapter-01/listing-013.json",
+      "language": "json",
+      "section": "Modify",
+      "source": "manuscript/part-01-foundations/chapter-01-web-apis-clients-servers-and-the-modern-web.md",
+      "source_lines": [
+        435,
+        443
+      ],
+      "bytes": 210,
+      "sha256": "da8f33276132ad95e9cfc5472a12089c3f1259801c8b1d795352d96315fc0dd5",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 1,
+      "path": "chapters/chapter-02/listing-001.js",
+      "language": "js",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        91,
+        96
+      ],
+      "bytes": 125,
+      "sha256": "1e67d40de93889f275d72f24d033c321e370c9a3a887d5d05a86d0d2faf5cd5e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 2,
+      "path": "chapters/chapter-02/listing-002.js",
+      "language": "js",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        102,
+        105
+      ],
+      "bytes": 160,
+      "sha256": "c37a57e1d05b8862b4ed512506a433a8396d64f6246f6c1ce74576d3b1f6b86b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 3,
+      "path": "chapters/chapter-02/listing-003.js",
+      "language": "js",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        111,
+        116
+      ],
+      "bytes": 100,
+      "sha256": "126239e546dc2078045324ec05537cf284bf1c396b3d75eb56e312a9d63d5049",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 4,
+      "path": "chapters/chapter-02/listing-004.js",
+      "language": "js",
+      "section": "Values and types",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        130,
+        134
+      ],
+      "bytes": 310,
+      "sha256": "e2af2aa3b328f699f85f84d2905b4c44aaf22c0e50ede40e23b0b37be0f34b92",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 5,
+      "path": "chapters/chapter-02/listing-005.js",
+      "language": "js",
+      "section": "`const` and `let`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        146,
+        149
+      ],
+      "bytes": 81,
+      "sha256": "5644f261123b4c615a7b1b18c7199a836bbe2d1d90701fd1060a685eb3e4fab6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 6,
+      "path": "chapters/chapter-02/listing-006.js",
+      "language": "js",
+      "section": "`const` and `let`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        155,
+        158
+      ],
+      "bytes": 179,
+      "sha256": "8b0782b4e2ed05f1416c5aaa2bd3f2341ed32655419e21ff4f8438b23f8a6637",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 7,
+      "path": "chapters/chapter-02/listing-007.js",
+      "language": "js",
+      "section": "`const` and `let`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        164,
+        167
+      ],
+      "bytes": 68,
+      "sha256": "e7ae72cdbef07b0c48def6d4db119c7e701b41ff790c7cee0f0b828c9a493485",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 8,
+      "path": "chapters/chapter-02/listing-008.js",
+      "language": "js",
+      "section": "Objects as resource representations",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        175,
+        183
+      ],
+      "bytes": 233,
+      "sha256": "6fc11bfff2a8c6ad76f51f06784b247c231dead00b72302f1f2ec855deec45bc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 9,
+      "path": "chapters/chapter-02/listing-009.js",
+      "language": "js",
+      "section": "Objects as resource representations",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        189,
+        193
+      ],
+      "bytes": 118,
+      "sha256": "3521fc2a9e3bcb07768eb6f7e01db03e0ecde12483b0fab34d9f9b66a1d398ff",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 10,
+      "path": "chapters/chapter-02/listing-010.js",
+      "language": "js",
+      "section": "Objects as resource representations",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        201,
+        201
+      ],
+      "bytes": 49,
+      "sha256": "d6d9a81ab875fc66105ea4a9c9b2804a6eeb630121b685d9920027bf077528d9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 11,
+      "path": "chapters/chapter-02/listing-011.js",
+      "language": "js",
+      "section": "Arrays as collections",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        211,
+        215
+      ],
+      "bytes": 236,
+      "sha256": "9a0feafeaaf0ff17df0f07040349708a4847231f663f4c53dabea08e752e3cdb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 12,
+      "path": "chapters/chapter-02/listing-012.js",
+      "language": "js",
+      "section": "Arrays as collections",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        223,
+        223
+      ],
+      "bytes": 86,
+      "sha256": "9862d0be6af6c11645a097e7dabdc7a4714e902dc07b8f9f4823721f1df4710f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 13,
+      "path": "chapters/chapter-02/listing-013.js",
+      "language": "js",
+      "section": "Arrays as collections",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        229,
+        229
+      ],
+      "bytes": 55,
+      "sha256": "7cdffd602d1a0bee1cff42e355b8cbc33ace0f1fc2b31daf61e215fa7083ea0c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 14,
+      "path": "chapters/chapter-02/listing-014.js",
+      "language": "js",
+      "section": "Arrays as collections",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        235,
+        235
+      ],
+      "bytes": 60,
+      "sha256": "da892a0741c492aa7573f67bc79b740e300cec76d885908c64d96d8df9ff8903",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 15,
+      "path": "chapters/chapter-02/listing-015.js",
+      "language": "js",
+      "section": "Functions and return values",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        245,
+        247
+      ],
+      "bytes": 75,
+      "sha256": "be914221c91979f1aed9f5ea869e56ec6690eaf7b36bf7b84845bb55dc4e6832",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 16,
+      "path": "chapters/chapter-02/listing-016.js",
+      "language": "js",
+      "section": "Functions and return values",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        253,
+        253
+      ],
+      "bytes": 63,
+      "sha256": "5960622778f7e92a739c06e8e046c9d58d5e3166d74b8de4a74ed916bcbf017e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 17,
+      "path": "chapters/chapter-02/listing-017.js",
+      "language": "js",
+      "section": "Functions and return values",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        259,
+        259
+      ],
+      "bytes": 78,
+      "sha256": "206a2f845225c7b8404b9b4402bc248aeb44fb8bda8614e9810c2523806958e4",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 18,
+      "path": "chapters/chapter-02/listing-018.js",
+      "language": "js",
+      "section": "Modules, imports, and exports",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        271,
+        279
+      ],
+      "bytes": 195,
+      "sha256": "71cc485a2552fb0f15e02ef9d9ee5591915671eb86ed69bc2cf67baedda77830",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 19,
+      "path": "chapters/chapter-02/listing-019.js",
+      "language": "js",
+      "section": "Modules, imports, and exports",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        285,
+        286
+      ],
+      "bytes": 75,
+      "sha256": "ae1383b2180181f58b6facde4ea74701f7d7a86e52bcea9baceab44cffbc43bb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 20,
+      "path": "chapters/chapter-02/listing-020.js",
+      "language": "js",
+      "section": "Promises at a conceptual level",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        300,
+        300
+      ],
+      "bytes": 38,
+      "sha256": "8309b88d18ad947874ef2bb0fd819e34e1ce502ada15cb504f6f2a96f7498eff",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 21,
+      "path": "chapters/chapter-02/listing-021.js",
+      "language": "js",
+      "section": "`async` and `await`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        310,
+        313
+      ],
+      "bytes": 142,
+      "sha256": "fab58c71cbed3a828bf1e69f9a0ab8927efffbaa3d8d2ebcdf0829ec54ec87b9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 22,
+      "path": "chapters/chapter-02/listing-022.js",
+      "language": "js",
+      "section": "Errors and failure paths",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        331,
+        337
+      ],
+      "bytes": 138,
+      "sha256": "6c8735248833b244798229891c62181c1a2f9bc90f4fbbfc159e065b6ee6a1f0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 23,
+      "path": "chapters/chapter-02/listing-023.js",
+      "language": "js",
+      "section": "Errors and failure paths",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        343,
+        348
+      ],
+      "bytes": 152,
+      "sha256": "49a2eb9349244701a6ce8dfd956b01cb17715ad5c8a148efdbf6c08a67c78ae4",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 24,
+      "path": "chapters/chapter-02/listing-024.js",
+      "language": "js",
+      "section": "JSON and JavaScript objects",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        358,
+        359
+      ],
+      "bytes": 97,
+      "sha256": "164ed4f223370171eb1926b03805b037f1c7053b81dcfadcd1dc3305fbeb2493",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 25,
+      "path": "chapters/chapter-02/listing-025.js",
+      "language": "js",
+      "section": "JSON and JavaScript objects",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        365,
+        365
+      ],
+      "bytes": 71,
+      "sha256": "90f7f1fdd021ba3871d72cbcf5128fadb38d9404fc2f5525fdefa43a10285a14",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 26,
+      "path": "chapters/chapter-02/listing-026.json",
+      "language": "json",
+      "section": "npm and `package.json`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        377,
+        388
+      ],
+      "bytes": 202,
+      "sha256": "ef459da8dfce9327606b97ea186563e3f8bc0e1252cb4409c81101961d7dce0d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 27,
+      "path": "chapters/chapter-02/listing-027.js",
+      "language": "js",
+      "section": "Environment variables",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        406,
+        406
+      ],
+      "bytes": 39,
+      "sha256": "ae1a647224f6ab356fdb57a84a8a8463d853677610a3d7307c0ec252dfa76038",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 28,
+      "path": "chapters/chapter-02/listing-028.js",
+      "language": "js",
+      "section": "Environment variables",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        412,
+        416
+      ],
+      "bytes": 123,
+      "sha256": "c3cef2f620907ebe7ca5cffbef2066ba92f9d170d9cb14b5913de7a3be4ca3d0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 29,
+      "path": "chapters/chapter-02/listing-029.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        428,
+        449
+      ],
+      "bytes": 602,
+      "sha256": "ac14e94300cca1ee5906bf7a9650bd1c38fca0a097640c51283099003c4ca342",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 30,
+      "path": "chapters/chapter-02/listing-030.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        455,
+        467
+      ],
+      "bytes": 338,
+      "sha256": "994d94e3464462614aaf0dd9435e7a197fd6c8c11a097d3d3e8bab6b21dac9d2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 31,
+      "path": "chapters/chapter-02/listing-031.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        473,
+        481
+      ],
+      "bytes": 210,
+      "sha256": "da8f33276132ad95e9cfc5472a12089c3f1259801c8b1d795352d96315fc0dd5",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 32,
+      "path": "chapters/chapter-02/listing-032.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        489,
+        499
+      ],
+      "bytes": 280,
+      "sha256": "2a9ba58a8f95c3504fde16091809cd6390310020a56472dbd28c262e158d02db",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 33,
+      "path": "chapters/chapter-02/listing-033.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        509,
+        517
+      ],
+      "bytes": 200,
+      "sha256": "f55e28f5aedfd51c3d0d236a9ffa171afa4b0a28f62da97b32b4eea3bc8dbcbd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 34,
+      "path": "chapters/chapter-02/listing-034.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        533,
+        539
+      ],
+      "bytes": 215,
+      "sha256": "149d582fc6e4c8e0966565e1aa5e2a7ba551ee9987b5e381c3880d38e3e752a9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 35,
+      "path": "chapters/chapter-02/listing-035.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        547,
+        550
+      ],
+      "bytes": 159,
+      "sha256": "a38370f1b143bccef0a6f380bb8c1dbef4e870f16c7f93703b5597ec51d84e4d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 36,
+      "path": "chapters/chapter-02/listing-036.js",
+      "language": "js",
+      "section": "Copy",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        564,
+        606
+      ],
+      "bytes": 985,
+      "sha256": "3810445fb90823aa4a92382c2d49006f9c73e4f0f1ce0c8b7187443f5cb9bad3",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 37,
+      "path": "chapters/chapter-02/listing-037.txt",
+      "language": "text",
+      "section": "Run",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        614,
+        614
+      ],
+      "bytes": 29,
+      "sha256": "8b1eef8e24e95944bf7652c6f9298801db158a12527cc74776c7186cc14fe49d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 38,
+      "path": "chapters/chapter-02/listing-038.js",
+      "language": "js",
+      "section": "Forgetting `await`",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        647,
+        648
+      ],
+      "bytes": 112,
+      "sha256": "8a63cd65cf09989cb128da1b5a39047eb89030cb4f8128a6ec6417e51f4546d4",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 2,
+      "listing": 39,
+      "path": "chapters/chapter-02/listing-039.js",
+      "language": "js",
+      "section": "Mutating data accidentally",
+      "source": "manuscript/part-01-foundations/chapter-02-javascript-essentials-for-api-development.md",
+      "source_lines": [
+        658,
+        661
+      ],
+      "bytes": 79,
+      "sha256": "f1133c8e2419d1e400b9bdd7f6769d9caa0513683d0e02db7cca853a9532c955",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 1,
+      "path": "chapters/chapter-03/listing-001.txt",
+      "language": "text",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        83,
+        86
+      ],
+      "bytes": 72,
+      "sha256": "2a6523040a57c92f07b822bd586a237e1f5481fa3cd9eb6220fed1ee2648dc59",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 2,
+      "path": "chapters/chapter-03/listing-002.txt",
+      "language": "text",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        92,
+        96
+      ],
+      "bytes": 129,
+      "sha256": "c0a9817b6ca867532a571bd550dfa74fdbba1eeccda87a677f07adcab5a382e1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 3,
+      "path": "chapters/chapter-03/listing-003.txt",
+      "language": "text",
+      "section": "Resources come before routes",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        148,
+        151
+      ],
+      "bytes": 106,
+      "sha256": "adb74d62593eecd5bbcfe10329b08431d973b952e3d4f2c5ad0d4adff352ce5b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 4,
+      "path": "chapters/chapter-03/listing-004.txt",
+      "language": "text",
+      "section": "Collections and items need different treatment",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        163,
+        163
+      ],
+      "bytes": 21,
+      "sha256": "7cafb849445553e07446453df276a9906cec69bad4271879d8d8a08ad8ab0c12",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 5,
+      "path": "chapters/chapter-03/listing-005.txt",
+      "language": "text",
+      "section": "Collections and items need different treatment",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        169,
+        169
+      ],
+      "bytes": 73,
+      "sha256": "edb1c2d22b6db20ac57a4e714c7354f0f3d2f21c4a4b936db9990e4296770caa",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 6,
+      "path": "chapters/chapter-03/listing-006.txt",
+      "language": "text",
+      "section": "Collections and items need different treatment",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        175,
+        175
+      ],
+      "bytes": 24,
+      "sha256": "e9f861289e0c7fb364ffd545cd2e70f59e63cb2bc0dfeaec7483d7b3b24c0812",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 7,
+      "path": "chapters/chapter-03/listing-007.txt",
+      "language": "text",
+      "section": "HTTP methods communicate intended behaviour",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        205,
+        205
+      ],
+      "bytes": 24,
+      "sha256": "e9f861289e0c7fb364ffd545cd2e70f59e63cb2bc0dfeaec7483d7b3b24c0812",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 8,
+      "path": "chapters/chapter-03/listing-008.txt",
+      "language": "text",
+      "section": "HTTP methods communicate intended behaviour",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        211,
+        211
+      ],
+      "bytes": 22,
+      "sha256": "853bc68b05ba298a25a4ce7cac4eec60d80d5aefc22d7ea594330acc44f716a1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 9,
+      "path": "chapters/chapter-03/listing-009.txt",
+      "language": "text",
+      "section": "HTTP methods communicate intended behaviour",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        217,
+        217
+      ],
+      "bytes": 24,
+      "sha256": "b82845c1a4b71e50bf93fa6c31aa873c0de1aea68af6f9a5550def96fb77ae63",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 10,
+      "path": "chapters/chapter-03/listing-010.txt",
+      "language": "text",
+      "section": "HTTP methods communicate intended behaviour",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        223,
+        223
+      ],
+      "bytes": 26,
+      "sha256": "df2de0d913f0c86766ba9e63f71c891d9f91d04b43bcdb5316a31a2f77bf1762",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 11,
+      "path": "chapters/chapter-03/listing-011.txt",
+      "language": "text",
+      "section": "HTTP methods communicate intended behaviour",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        229,
+        229
+      ],
+      "bytes": 27,
+      "sha256": "6aa940f6555402036e27d14b8ba075c216b38d460e2604f106482e5923178ee7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 12,
+      "path": "chapters/chapter-03/listing-012.txt",
+      "language": "text",
+      "section": "Idempotency helps clients cope with retries",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        253,
+        253
+      ],
+      "bytes": 22,
+      "sha256": "853bc68b05ba298a25a4ce7cac4eec60d80d5aefc22d7ea594330acc44f716a1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 13,
+      "path": "chapters/chapter-03/listing-013.http",
+      "language": "http",
+      "section": "Idempotency helps clients cope with retries",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        261,
+        262
+      ],
+      "bytes": 74,
+      "sha256": "8f0275e2d5891d94b7de7e0ba5312d85c2fbcfab9030d58aadda71ffd176254b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 14,
+      "path": "chapters/chapter-03/listing-014.http",
+      "language": "http",
+      "section": "Request and response bodies carry representations",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        301,
+        302
+      ],
+      "bytes": 53,
+      "sha256": "82de14e0684bb1a532bb16b6f32b721f15e78fd25a72f6dc1a86ae5e59937a2f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 15,
+      "path": "chapters/chapter-03/listing-015.json",
+      "language": "json",
+      "section": "Request and response bodies carry representations",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        306,
+        311
+      ],
+      "bytes": 161,
+      "sha256": "9041d973b99ae038be2246ff0e22c1d221b0cf9bfba909a5df841ff807bfddde",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 16,
+      "path": "chapters/chapter-03/listing-016.http",
+      "language": "http",
+      "section": "Request and response bodies carry representations",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        317,
+        319
+      ],
+      "bytes": 82,
+      "sha256": "3bcd4e63c865d3be6546c7b09018a6ab9a7069e8efd101b0724a6160783f9925",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 17,
+      "path": "chapters/chapter-03/listing-017.json",
+      "language": "json",
+      "section": "Request and response bodies carry representations",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        323,
+        330
+      ],
+      "bytes": 198,
+      "sha256": "96e1f635839530f5d1116cd9fa3b1ee9062a0f6867897a6405f0262c88f37104",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 18,
+      "path": "chapters/chapter-03/listing-018.txt",
+      "language": "text",
+      "section": "Statelessness does not mean no state exists",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        374,
+        375
+      ],
+      "bytes": 54,
+      "sha256": "3ce94313a2506f91b433d132a9df7ba367a219352ac52fce6630a06ab795cc78",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 19,
+      "path": "chapters/chapter-03/listing-019.txt",
+      "language": "text",
+      "section": "Statelessness does not mean no state exists",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        381,
+        381
+      ],
+      "bytes": 34,
+      "sha256": "e75055cbc978d1585d1ca0b88ccf5c4fd288359089594f29f886e4e71e266196",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 20,
+      "path": "chapters/chapter-03/listing-020.json",
+      "language": "json",
+      "section": "Errors should be designed, not improvised",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        393,
+        399
+      ],
+      "bytes": 132,
+      "sha256": "0cf69025547ca2dce66d6cf89e3175f5aaf36e808328f5baa15ce22429381125",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 21,
+      "path": "chapters/chapter-03/listing-021.json",
+      "language": "json",
+      "section": "Errors should be designed, not improvised",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        405,
+        414
+      ],
+      "bytes": 270,
+      "sha256": "bbe47de7ef08c4e8bd21c4c5ef03cf5e00931f10791aee81ae4f64f687874f57",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 22,
+      "path": "chapters/chapter-03/listing-022.txt",
+      "language": "text",
+      "section": "Versioning is planning for change",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        426,
+        426
+      ],
+      "bytes": 17,
+      "sha256": "9e7cb6bf8fcecb89cd99b282e05a95622def2e48cb678d9caee90b9090d62070",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 23,
+      "path": "chapters/chapter-03/listing-023.txt",
+      "language": "text",
+      "section": "Pagination, filtering, and sorting are design topics",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        452,
+        452
+      ],
+      "bytes": 72,
+      "sha256": "61e85eaf334a4fbed0dcc4d931ea4dcb4058fcbc8e1e4501ad1c3e8b682da48e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 24,
+      "path": "chapters/chapter-03/listing-024.json",
+      "language": "json",
+      "section": "Pagination, filtering, and sorting are design topics",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        458,
+        468
+      ],
+      "bytes": 173,
+      "sha256": "16ac1b3f1737a22909c423fb24ee4d7a2f0d8c45817d23c7b5579fd09404e84e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 25,
+      "path": "chapters/chapter-03/listing-025.txt",
+      "language": "text",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        493,
+        504
+      ],
+      "bytes": 454,
+      "sha256": "177595ffd7284c7c75fe9e0bf275d4f70b9e41a4b8f2506263dcac22045a8c00",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 26,
+      "path": "chapters/chapter-03/listing-026.txt",
+      "language": "text",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        512,
+        514
+      ],
+      "bytes": 104,
+      "sha256": "28e25f7ea64a8215ee6dc7d1a931bc2973eb8a22dc8a78022bc390a983d7c578",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 27,
+      "path": "chapters/chapter-03/listing-027.http",
+      "language": "http",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        524,
+        526
+      ],
+      "bytes": 90,
+      "sha256": "8d3ca80618a7fb3af255d398ed8204db179baab6de17b07029108cf2b3a3f2cb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 28,
+      "path": "chapters/chapter-03/listing-028.json",
+      "language": "json",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        530,
+        532
+      ],
+      "bytes": 67,
+      "sha256": "719c3857d4e806adf2eb208fbc002a43b182a5c37a556071c59ff988036fec6d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 29,
+      "path": "chapters/chapter-03/listing-029.http",
+      "language": "http",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        540,
+        542
+      ],
+      "bytes": 94,
+      "sha256": "4602ca67746f513c9b5bc1d711ef4d931a8a5e2697a1dd02cb0d4a4354de8149",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 30,
+      "path": "chapters/chapter-03/listing-030.json",
+      "language": "json",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        546,
+        552
+      ],
+      "bytes": 160,
+      "sha256": "0e584ec447dbea6aa7fd7ce9f7710067b5f2c4c1fe7106aec1138f862bddfbe2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 31,
+      "path": "chapters/chapter-03/listing-031.http",
+      "language": "http",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        560,
+        561
+      ],
+      "bytes": 54,
+      "sha256": "fd120c50967f918f5b23107da1e5c706794df67aceac331ab6d8e62c7744488a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 32,
+      "path": "chapters/chapter-03/listing-032.json",
+      "language": "json",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        565,
+        571
+      ],
+      "bytes": 139,
+      "sha256": "595ae4deadeb1c10bdad1340b0bc61f0db93e188b91d5f1fb8f5c2390b538aec",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 3,
+      "listing": 33,
+      "path": "chapters/chapter-03/listing-033.txt",
+      "language": "text",
+      "section": "Copy",
+      "source": "manuscript/part-01-foundations/chapter-03-http-rest-and-resource-oriented-design.md",
+      "source_lines": [
+        585,
+        591
+      ],
+      "bytes": 246,
+      "sha256": "b666531a1c0cee4ed9452729e82273f24ae4df25746ae1e0ec5b0842f6a4ec92",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 1,
+      "path": "chapters/chapter-04/listing-001.yaml",
+      "language": "yaml",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        102,
+        114
+      ],
+      "bytes": 236,
+      "sha256": "c8cc7eed7a3cd03abe3be58ef2975501ae98e931746d18ef9e3bcf39dc79f8c5",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 2,
+      "path": "chapters/chapter-04/listing-002.yaml",
+      "language": "yaml",
+      "section": "OpenAPI 3.1 document shape",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        140,
+        145
+      ],
+      "bytes": 70,
+      "sha256": "dd147fa6bd69341eaae786d1698e31e90884961302d4984ce65ae372761323d9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 3,
+      "path": "chapters/chapter-04/listing-003.yaml",
+      "language": "yaml",
+      "section": "YAML and JSON are two representations of the same structure",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        164,
+        166
+      ],
+      "bytes": 47,
+      "sha256": "481bf3d53fe99e3c2d4c2c39dfeb316f4b546a118bf04b4ea67c09c36b801ecd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 4,
+      "path": "chapters/chapter-04/listing-004.json",
+      "language": "json",
+      "section": "YAML and JSON are two representations of the same structure",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        170,
+        175
+      ],
+      "bytes": 74,
+      "sha256": "a1a7cfe2ef93c355193b2bf33c634916c20145072fd22654f299391677b72a7f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 5,
+      "path": "chapters/chapter-04/listing-005.yaml",
+      "language": "yaml",
+      "section": "The `info` section identifies the API",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        187,
+        190
+      ],
+      "bytes": 104,
+      "sha256": "167231b9041efdf6fa32755aa9d76da0282141fb10b075336e435d0ff3f53fe0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 6,
+      "path": "chapters/chapter-04/listing-006.yaml",
+      "language": "yaml",
+      "section": "The `servers` section gives base URLs",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        202,
+        206
+      ],
+      "bytes": 157,
+      "sha256": "3d0017cd5b069be99cb3e7b3f010394d3fbd193eb3da5ad52a51c2efefe7055f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 7,
+      "path": "chapters/chapter-04/listing-007.yaml",
+      "language": "yaml",
+      "section": "Paths and operations describe endpoint behaviour",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        218,
+        226
+      ],
+      "bytes": 159,
+      "sha256": "39b1b9e0ccaf386cd006bb090105a64348b86331b9be3b81cf4bb9c1786ed2da",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 8,
+      "path": "chapters/chapter-04/listing-008.yaml",
+      "language": "yaml",
+      "section": "Parameters describe values outside the body",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        248,
+        255
+      ],
+      "bytes": 136,
+      "sha256": "9f7bdafbea1c7d7c6a8c65d9a9e437995fe6c39771df34ad3478063c4a690f67",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 9,
+      "path": "chapters/chapter-04/listing-009.yaml",
+      "language": "yaml",
+      "section": "Parameters describe values outside the body",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        263,
+        270
+      ],
+      "bytes": 129,
+      "sha256": "88b1711e6f2510bfe7ccc52c688b948dc68ed3566c0c4381478a5a789e5bf277",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 10,
+      "path": "chapters/chapter-04/listing-010.yaml",
+      "language": "yaml",
+      "section": "`requestBody` describes data sent by the client",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        280,
+        285
+      ],
+      "bytes": 125,
+      "sha256": "97b73c01d71e32c25987a8db656644464eb9f39fba66c3c232239e2a31071d1c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 11,
+      "path": "chapters/chapter-04/listing-011.yaml",
+      "language": "yaml",
+      "section": "Responses describe status codes and body shapes",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        297,
+        301
+      ],
+      "bytes": 100,
+      "sha256": "c3df01d8f8a456b12cc6de412246eff0908bc7c72d0235a7994639ea0cae2827",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 12,
+      "path": "chapters/chapter-04/listing-012.yaml",
+      "language": "yaml",
+      "section": "Responses describe status codes and body shapes",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        309,
+        314
+      ],
+      "bytes": 131,
+      "sha256": "9ae243fff0bd6173002237c380e02571d489f8efb4367c11635d85f84098157d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 13,
+      "path": "chapters/chapter-04/listing-013.yaml",
+      "language": "yaml",
+      "section": "Schemas describe data shape",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        324,
+        335
+      ],
+      "bytes": 202,
+      "sha256": "18d98a0e66077bc246e738386eb2852ef399d87be0a417b4298ccef1f9a1caa9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 14,
+      "path": "chapters/chapter-04/listing-014.yaml",
+      "language": "yaml",
+      "section": "Components keep contracts consistent",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        347,
+        354
+      ],
+      "bytes": 132,
+      "sha256": "31f788cddd9a0303ed4f834c515accbe9b5f5f3eaf0f431d744dc3ab3742c697",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 15,
+      "path": "chapters/chapter-04/listing-015.yaml",
+      "language": "yaml",
+      "section": "Examples help humans understand the contract",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        366,
+        370
+      ],
+      "bytes": 108,
+      "sha256": "6d2dc3aca2d14c39bac023f4d49723144b3172fffb341f412be4c0d21923a669",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 16,
+      "path": "chapters/chapter-04/listing-016.yaml",
+      "language": "yaml",
+      "section": "Tags organise documentation",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        382,
+        384
+      ],
+      "bytes": 75,
+      "sha256": "b3f5215832d56961873f6622d10beb777ac3b11fb33a47b2b56ddb783e009ea9",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 17,
+      "path": "chapters/chapter-04/listing-017.yaml",
+      "language": "yaml",
+      "section": "Tags organise documentation",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        390,
+        390
+      ],
+      "bytes": 17,
+      "sha256": "aa919334734ed3351234489e393bfdd4fc0c4cc860c73026cabc1145ef342b27",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 18,
+      "path": "chapters/chapter-04/listing-018.yaml",
+      "language": "yaml",
+      "section": "Security schemes preview authentication requirements",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        400,
+        405
+      ],
+      "bytes": 109,
+      "sha256": "a81f88e81630e84bdcf62fe4ca371e36283fde4ffb35216db72a92e001eca32b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 19,
+      "path": "chapters/chapter-04/listing-019.yaml",
+      "language": "yaml",
+      "section": "Security schemes preview authentication requirements",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        411,
+        412
+      ],
+      "bytes": 29,
+      "sha256": "b88668b4c7dac9ef0684a54a35f650fcf98f6f62f430a1089668fcf47becedaf",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 20,
+      "path": "chapters/chapter-04/listing-020.yaml",
+      "language": "yaml",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        430,
+        518
+      ],
+      "bytes": 2077,
+      "sha256": "7e77c042fa36b89c3f0131201e6d3956cf27ebf6205c9156b48a7ff2cdafe549",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 21,
+      "path": "chapters/chapter-04/listing-021.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        530,
+        533
+      ],
+      "bytes": 62,
+      "sha256": "5743c31223d9c60ca7eb95f8df6c907e64245b1415ac8751b254d764bd8a0ca2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 22,
+      "path": "chapters/chapter-04/listing-022.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        541,
+        543
+      ],
+      "bytes": 82,
+      "sha256": "3a11c69f69114a00ef9ba018cf9a004d6b81e36a67cf7513ed6b55b270aadf25",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 23,
+      "path": "chapters/chapter-04/listing-023.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        551,
+        556
+      ],
+      "bytes": 112,
+      "sha256": "d4e94096ea25ff2288fcfa1aca68441be6408d41e366ccf9d6ac674ce5084588",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 24,
+      "path": "chapters/chapter-04/listing-024.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        564,
+        567
+      ],
+      "bytes": 69,
+      "sha256": "f442acbde395bf434cb39601d7580cbd31bbc7af405fe43c1782979ad4cd883c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 25,
+      "path": "chapters/chapter-04/listing-025.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        575,
+        580
+      ],
+      "bytes": 96,
+      "sha256": "308f6a864828863627fdb715fe4f4cb5c2edc24c4ff68b12da70bf0d200063d7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 4,
+      "listing": 26,
+      "path": "chapters/chapter-04/listing-026.yaml",
+      "language": "yaml",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-01-foundations/chapter-04-api-first-design-with-openapi.md",
+      "source_lines": [
+        588,
+        594
+      ],
+      "bytes": 154,
+      "sha256": "cedf2face74d50826acd2ea067080520a84c07d8ea275c2827a46787f49a2b0d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 1,
+      "path": "chapters/chapter-05/listing-001.js",
+      "language": "js",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        75,
+        89
+      ],
+      "bytes": 330,
+      "sha256": "8bbfdb914274fe85bde4a3de7e8c40e48abbe0b6113f913f9f97436dd3fe9c7c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 2,
+      "path": "chapters/chapter-05/listing-002.js",
+      "language": "js",
+      "section": "Koa uses middleware",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        109,
+        112
+      ],
+      "bytes": 92,
+      "sha256": "ffec7dd728d5686ceea2a5dda5a88fd06aed7aa43a15e692bf7547b67eaa2d16",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 3,
+      "path": "chapters/chapter-05/listing-003.js",
+      "language": "js",
+      "section": "The context object controls the response",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        124,
+        136
+      ],
+      "bytes": 263,
+      "sha256": "6ef5565ee1ba639f074558deafe67a0f173f5cb1e4b4c9b1ef13100fcab5ffc7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 4,
+      "path": "chapters/chapter-05/listing-004.txt",
+      "language": "text",
+      "section": "Routes should express resource design",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        146,
+        150
+      ],
+      "bytes": 132,
+      "sha256": "19d080217c5a101d3cc2387ccb34bfc9b5701946c28a7a664dac04b7b47e17aa",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 5,
+      "path": "chapters/chapter-05/listing-005.txt",
+      "language": "text",
+      "section": "Separate route handling from data handling",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        160,
+        167
+      ],
+      "bytes": 115,
+      "sha256": "ba37017a6ef44da0488084ee35adc1567b416e022a7243b0e053c662b62618b2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 6,
+      "path": "chapters/chapter-05/listing-006.js",
+      "language": "js",
+      "section": "In-memory data is a teaching shortcut",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        181,
+        181
+      ],
+      "bytes": 53,
+      "sha256": "bd6cded2768223f4ff3d62d43895b903465f550021f31d2dc65da0b55d9f2743",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 7,
+      "path": "chapters/chapter-05/listing-007.txt",
+      "language": "text",
+      "section": "Start with read routes before write routes",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        204,
+        204
+      ],
+      "bytes": 85,
+      "sha256": "f79c01c530763e39be0f09a2c69bc53ecf73ccf842a4448f535a0fec9d3db71c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 8,
+      "path": "chapters/chapter-05/listing-008.js",
+      "language": "js",
+      "section": "Body parsing is separate from routing",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        216,
+        216
+      ],
+      "bytes": 36,
+      "sha256": "013c92033d897fd644be5d4b0b9905534fb70aa02f6a45f7f4f4e7e0d966dae8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 9,
+      "path": "chapters/chapter-05/listing-009.js",
+      "language": "js",
+      "section": "Environment configuration belongs at the edge",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        230,
+        230
+      ],
+      "bytes": 38,
+      "sha256": "5b6c7e3fcd5e0c04af5f24d6e9d343ff0c2bd2455b106f6fa3e24572c3a01c68",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 10,
+      "path": "chapters/chapter-05/listing-010.js",
+      "language": "js",
+      "section": "Configuration should not be buried in code",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        244,
+        245
+      ],
+      "bytes": 55,
+      "sha256": "029ca65b6bf360fa1ed028394e1635848a685106438c7a2b0be406109e3ad452",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 11,
+      "path": "chapters/chapter-05/listing-011.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        255,
+        268
+      ],
+      "bytes": 355,
+      "sha256": "7c01dddba05dbf8a078523856ac22d2e0e6630aafcc7bbb8445085e057a4b639",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 12,
+      "path": "chapters/chapter-05/listing-012.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        274,
+        280
+      ],
+      "bytes": 149,
+      "sha256": "b33e6e68faceeb3e0a759b7f13c02767cd55d8398f3323f2bb6797d5807e9021",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 13,
+      "path": "chapters/chapter-05/listing-013.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        286,
+        303
+      ],
+      "bytes": 345,
+      "sha256": "36ca4f60d03e2963eb29c31a437759c17d414c211d999191ce53157870f76d15",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 14,
+      "path": "chapters/chapter-05/listing-014.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        319,
+        331
+      ],
+      "bytes": 257,
+      "sha256": "b9d0f2d6e0edcc0b6835ed139be6730ba46fcb374f5337b176e06883ca91ad51",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 15,
+      "path": "chapters/chapter-05/listing-015.js",
+      "language": "js",
+      "section": "Copy",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        354,
+        357
+      ],
+      "bytes": 87,
+      "sha256": "05cd77b92be432cd8c1d6ca79f25e83091ddcb7366a8a5c08f910cde58860655",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 16,
+      "path": "chapters/chapter-05/listing-016.js",
+      "language": "js",
+      "section": "Modify",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        379,
+        385
+      ],
+      "bytes": 122,
+      "sha256": "85337617a242e920711ae153792d7be50b56806f9207b6130f8f22fb1033fb36",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 17,
+      "path": "chapters/chapter-05/listing-017.txt",
+      "language": "text",
+      "section": "Professional Practice",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        443,
+        450
+      ],
+      "bytes": 115,
+      "sha256": "ba37017a6ef44da0488084ee35adc1567b416e022a7243b0e053c662b62618b2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 18,
+      "path": "chapters/chapter-05/listing-018.json",
+      "language": "json",
+      "section": "Use consistent response shapes early",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        490,
+        490
+      ],
+      "bytes": 33,
+      "sha256": "097a5a9250712bd945825bffe017fe45d0332fa4c84da1e498e20c2254ae3dec",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 5,
+      "listing": 19,
+      "path": "chapters/chapter-05/listing-019.json",
+      "language": "json",
+      "section": "Use consistent response shapes early",
+      "source": "manuscript/part-02-building-the-api/chapter-05-building-a-rest-api-with-nodejs-and-koa.md",
+      "source_lines": [
+        496,
+        501
+      ],
+      "bytes": 89,
+      "sha256": "bec20626b672ace4a4e8141ebe1f15f3464cb5468819f979c4bdd1689486eb24",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 1,
+      "path": "chapters/chapter-06/listing-001.sql",
+      "language": "sql",
+      "section": "Primary keys identify rows",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        147,
+        147
+      ],
+      "bytes": 43,
+      "sha256": "b31887c6c85688aa19b829fe21cc4841be2e6c4f361ad25e84d4559752267f28",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 2,
+      "path": "chapters/chapter-06/listing-002.sql",
+      "language": "sql",
+      "section": "Foreign keys connect related tables",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        159,
+        160
+      ],
+      "bytes": 71,
+      "sha256": "e02a5762f0781a1603f4b9243724654452c85063b5a5234360d0f9ca0c1f95fa",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 3,
+      "path": "chapters/chapter-06/listing-003.js",
+      "language": "js",
+      "section": "Parameterised queries separate code from data",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        197,
+        197
+      ],
+      "bytes": 81,
+      "sha256": "0c6416b54711ee08cef3984d101f563e4a8da1687511b550a6536556b6a4a960",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 4,
+      "path": "chapters/chapter-06/listing-004.js",
+      "language": "js",
+      "section": "Parameterised queries separate code from data",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        205,
+        207
+      ],
+      "bytes": 144,
+      "sha256": "65573ebb5e889dca6244cfdd4624508a9c8710a7ad4a2cf1e8814cf008cf9671",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 5,
+      "path": "chapters/chapter-06/listing-005.js",
+      "language": "js",
+      "section": "Connection pools reuse database connections",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        221,
+        230
+      ],
+      "bytes": 258,
+      "sha256": "3c18bc358090ddf172d305c7a43de20880fa687b0ccf58281ca0f5301eafbfc3",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 6,
+      "path": "chapters/chapter-06/listing-006.js",
+      "language": "js",
+      "section": "Database calls are asynchronous in Node.js",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        242,
+        248
+      ],
+      "bytes": 188,
+      "sha256": "0cf96e995c8bcaeb7a96ff085c3ccda8a95beb515eb3927f152f7e8cec5ce7bd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 7,
+      "path": "chapters/chapter-06/listing-007.js",
+      "language": "js",
+      "section": "Database calls are asynchronous in Node.js",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        256,
+        257
+      ],
+      "bytes": 78,
+      "sha256": "c6c287cf99a9285feb6c8eba6d0f84e4a91b649e23c19e9a053ec2ed5d90531c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 8,
+      "path": "chapters/chapter-06/listing-008.sql",
+      "language": "sql",
+      "section": "Pagination protects clients and servers",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        283,
+        287
+      ],
+      "bytes": 121,
+      "sha256": "e305e3b8d227d11c6a8f1575996ff9016c07943a216225fe543e0848d4cbb783",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 9,
+      "path": "chapters/chapter-06/listing-009.sql",
+      "language": "sql",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        338,
+        346
+      ],
+      "bytes": 281,
+      "sha256": "d1e87e54a1c03d01efbcffcc606b0bf956338f8c40e5b8e226fa5d8088202592",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 10,
+      "path": "chapters/chapter-06/listing-010.sql",
+      "language": "sql",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        354,
+        363
+      ],
+      "bytes": 260,
+      "sha256": "0e8724a4fbd9e23cf952c43c33091d07d219d13c8fe54a8b786d8397bbb2f9b0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 11,
+      "path": "chapters/chapter-06/listing-011.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        371,
+        381
+      ],
+      "bytes": 254,
+      "sha256": "4e398f3981bdfec82f0f32e7d9d82add4688a4f7dcaa9df83a4b7f4e97821ed8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 12,
+      "path": "chapters/chapter-06/listing-012.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        389,
+        397
+      ],
+      "bytes": 241,
+      "sha256": "a1bc04c32d30036d3c513fa8b0c9571964de8a0776de4181547d401a88a4ff69",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 13,
+      "path": "chapters/chapter-06/listing-013.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        405,
+        409
+      ],
+      "bytes": 142,
+      "sha256": "55acc76d9b86fe71688dd722935f677e106d5fd59de6538a91cfaf25a38adca3",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 14,
+      "path": "chapters/chapter-06/listing-014.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        419,
+        430
+      ],
+      "bytes": 262,
+      "sha256": "abe2ef95a9e2d0cb7d46cd4ee7b0d620e8ed6b898d9ff2ab01b66a67ce483a0d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 15,
+      "path": "chapters/chapter-06/listing-015.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        438,
+        448
+      ],
+      "bytes": 233,
+      "sha256": "2a249018b892673c88f9c9f86379fccf3580b13c92dc770644fb2cd6cd91a5da",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 16,
+      "path": "chapters/chapter-06/listing-016.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        456,
+        465
+      ],
+      "bytes": 245,
+      "sha256": "8d9ea24af952e6be1f584d8847c6fc72c5cc508bb68df6fbbdfc3b4d5865a753",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 17,
+      "path": "chapters/chapter-06/listing-017.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        473,
+        480
+      ],
+      "bytes": 175,
+      "sha256": "a04e35fd21e9028bb167d16b1782341b3e5fde4afa00f2f1b4d7e49ac91168bc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 18,
+      "path": "chapters/chapter-06/listing-018.sql",
+      "language": "sql",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        494,
+        494
+      ],
+      "bytes": 27,
+      "sha256": "ee3d6a507426ad2cff51b1d0f71daf86d727bc2143bc0c23092f14f0061432b2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 6,
+      "listing": 19,
+      "path": "chapters/chapter-06/listing-019.sql",
+      "language": "sql",
+      "section": "Try It Yourself",
+      "source": "manuscript/part-02-building-the-api/chapter-06-data-modelling-and-persistence-with-mysql.md",
+      "source_lines": [
+        609,
+        616
+      ],
+      "bytes": 160,
+      "sha256": "dc36da6c3e8709e3df2731e0af6894a218d52e87777f9be223d8ffdba3746260",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 1,
+      "path": "chapters/chapter-07/listing-001.json",
+      "language": "json",
+      "section": "Why This Topic Matters",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        18,
+        23
+      ],
+      "bytes": 168,
+      "sha256": "3bc488849f43e726d923d3803e1d62e2de1fa350ff20dee27fbc1a8e1bcecb9d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 2,
+      "path": "chapters/chapter-07/listing-002.js",
+      "language": "js",
+      "section": "JSON Schema describes data rules",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        121,
+        131
+      ],
+      "bytes": 405,
+      "sha256": "f8b244cc9b8d0528e3d2e8ab97e8b6cfefc96119e06522c7a7956fd70de10b3c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 3,
+      "path": "chapters/chapter-07/listing-003.js",
+      "language": "js",
+      "section": "Ajv validates schemas at runtime",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        155,
+        171
+      ],
+      "bytes": 391,
+      "sha256": "e3f14d436e91b0c810ffbbd015755e1a5fe80b94e825389b5bb3ecf6e0b28732",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 4,
+      "path": "chapters/chapter-07/listing-004.js",
+      "language": "js",
+      "section": "Middleware keeps validation consistent",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        185,
+        209
+      ],
+      "bytes": 543,
+      "sha256": "cbbb0cc3a9b1d1f388d34c21e8eedabb9dd02e482b81b7b63001dc68c5847836",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 5,
+      "path": "chapters/chapter-07/listing-005.js",
+      "language": "js",
+      "section": "Middleware keeps validation consistent",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        215,
+        219
+      ],
+      "bytes": 186,
+      "sha256": "659482b7ac5f3c9144aac6802725754cca8ec99d147de6063f1de0cc09c102bc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 6,
+      "path": "chapters/chapter-07/listing-006.json",
+      "language": "json",
+      "section": "Consistent error response shape helps clients",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        233,
+        241
+      ],
+      "bytes": 181,
+      "sha256": "2ed693209173f8ef5c6b02d6075827347ed866621294a76fca2966be9b1f4ef4",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 7,
+      "path": "chapters/chapter-07/listing-007.json",
+      "language": "json",
+      "section": "Fail closed and reject unexpected fields",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        271,
+        277
+      ],
+      "bytes": 129,
+      "sha256": "3188b24bd46139d9f1da8ea4102ca0baa8f3b9b406ce80201af6cbccff4fc55a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 8,
+      "path": "chapters/chapter-07/listing-008.txt",
+      "language": "text",
+      "section": "Allow-list query parameters and sort fields",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        289,
+        289
+      ],
+      "bytes": 70,
+      "sha256": "7820c71bd1c13f4f49d02936bc604d42f2367ec819677ce5e607db0bb1dbf48d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 9,
+      "path": "chapters/chapter-07/listing-009.js",
+      "language": "js",
+      "section": "Allow-list query parameters and sort fields",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        302,
+        320
+      ],
+      "bytes": 348,
+      "sha256": "0bb069cb6d7babda35f4f13dcb884d2a3099445f8c78bf9549f5e0f5485a72bc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 10,
+      "path": "chapters/chapter-07/listing-010.json",
+      "language": "json",
+      "section": "Avoid over-sharing error details",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        344,
+        346
+      ],
+      "bytes": 97,
+      "sha256": "76ccd7fe0cb78e6e2fea86a8bf34d0ce09ca3717144f522fe7efa95e51bb7059",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 11,
+      "path": "chapters/chapter-07/listing-011.json",
+      "language": "json",
+      "section": "Avoid over-sharing error details",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        352,
+        357
+      ],
+      "bytes": 97,
+      "sha256": "9f137434ffa7b658c6e8bb9b4815814cbcb6cc839323f3a0afac903b61e5840b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 12,
+      "path": "chapters/chapter-07/listing-012.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        374,
+        379
+      ],
+      "bytes": 150,
+      "sha256": "90ace9de0faddbc51c80d0f1a81180120e9cd3edbb6ba5cc4f2619ec0e5c2d3f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 13,
+      "path": "chapters/chapter-07/listing-013.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        385,
+        395
+      ],
+      "bytes": 412,
+      "sha256": "081a86c7918307e4f6b3db002c074d7cd3ba9b657343eaf00090995dab19efeb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 14,
+      "path": "chapters/chapter-07/listing-014.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        401,
+        405
+      ],
+      "bytes": 105,
+      "sha256": "2517f03eda993c3c78bc6dad2f589fdf8eb11716ef70b0e82da8629247a15d7c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 15,
+      "path": "chapters/chapter-07/listing-015.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        411,
+        420
+      ],
+      "bytes": 357,
+      "sha256": "ed15dd2302b3cad15cb13d5c01e54abce8ecd4d7fc6e01841aba25f1b0beb74d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 16,
+      "path": "chapters/chapter-07/listing-016.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        432,
+        439
+      ],
+      "bytes": 324,
+      "sha256": "ecf6d1d877b921d0b0a78265a11cdb32c8727a58ad7b8a3c171e63e6a784c859",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 17,
+      "path": "chapters/chapter-07/listing-017.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        447,
+        465
+      ],
+      "bytes": 424,
+      "sha256": "75f637cd4f834f7f33f045c3ccd6d12034933b923659fe92b3bf7bd146296e9a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 18,
+      "path": "chapters/chapter-07/listing-018.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        473,
+        477
+      ],
+      "bytes": 186,
+      "sha256": "659482b7ac5f3c9144aac6802725754cca8ec99d147de6063f1de0cc09c102bc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 19,
+      "path": "chapters/chapter-07/listing-019.json",
+      "language": "json",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        493,
+        493
+      ],
+      "bytes": 78,
+      "sha256": "edfdc75dfc8a29c68fc08993c900306b1287cf3edbaedbca8f5465ccaca21f7f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 20,
+      "path": "chapters/chapter-07/listing-020.json",
+      "language": "json",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        497,
+        497
+      ],
+      "bytes": 69,
+      "sha256": "53de40a4b2666eb1ec54bb9c9e13c1c99070bf2008378b5eef5026cc1386b252",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 21,
+      "path": "chapters/chapter-07/listing-021.json",
+      "language": "json",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        501,
+        501
+      ],
+      "bytes": 88,
+      "sha256": "799b84b1e24958f3de9eb110edc401a03d02d8557868c8e7b17ada1d2f84fee1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 22,
+      "path": "chapters/chapter-07/listing-022.json",
+      "language": "json",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        505,
+        505
+      ],
+      "bytes": 93,
+      "sha256": "dfe47e7459e5ccaf2a37093c1238c695e7dc68a8f90f97a4be2fc685b3243fba",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 7,
+      "listing": 23,
+      "path": "chapters/chapter-07/listing-023.txt",
+      "language": "text",
+      "section": "Try It Yourself",
+      "source": "manuscript/part-02-building-the-api/chapter-07-validation-errors-and-defensive-api-design.md",
+      "source_lines": [
+        624,
+        624
+      ],
+      "bytes": 36,
+      "sha256": "8c95fcd1b3bcdd7d23ec922a1ec464888622623861fb47d35366ac1a76cca716",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 1,
+      "path": "chapters/chapter-08/listing-001.http",
+      "language": "http",
+      "section": "The Basic Idea",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        69,
+        69
+      ],
+      "bytes": 36,
+      "sha256": "421735803cb11bb9685394af1bf5af9f0a772eeec3047beb333f316465451e31",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 2,
+      "path": "chapters/chapter-08/listing-002.json",
+      "language": "json",
+      "section": "Tokens carry claims, not trust by magic",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        112,
+        116
+      ],
+      "bytes": 59,
+      "sha256": "c7462394ce08b931a238b05d994950f2afc7feafce7a1e31aac7f24c27523b31",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 3,
+      "path": "chapters/chapter-08/listing-003.js",
+      "language": "js",
+      "section": "Middleware can protect routes before handlers run",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        156,
+        156
+      ],
+      "bytes": 53,
+      "sha256": "72749021ddd659f4d094dcffea28587f4a9737de644850cfd06fd0fb48331fe6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 4,
+      "path": "chapters/chapter-08/listing-004.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        178,
+        182
+      ],
+      "bytes": 108,
+      "sha256": "08a88bf0e5446eb6051c25dd3eba3155f4b4ba999823278413a1569ca302af6a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 5,
+      "path": "chapters/chapter-08/listing-005.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        190,
+        193
+      ],
+      "bytes": 77,
+      "sha256": "aeee8c873468b43ccf6d8f1f04f5516615ede36896b13843a5eb51bfe1512cc3",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 6,
+      "path": "chapters/chapter-08/listing-006.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        199,
+        206
+      ],
+      "bytes": 116,
+      "sha256": "6c022b84220458b656a1e29f0b68365e5b8444583d62d197dc3c1b02558b3c5c",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 7,
+      "path": "chapters/chapter-08/listing-007.http",
+      "language": "http",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        212,
+        214
+      ],
+      "bytes": 85,
+      "sha256": "c97ca48032fa467bdbf719dfdec99996fed057cc886d04f8afece77802f7c7e7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 8,
+      "path": "chapters/chapter-08/listing-008.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        222,
+        243
+      ],
+      "bytes": 438,
+      "sha256": "ee6238704e34ba87409c57a66290f804b61f0dc15437b0a519ff5812b37196c8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 9,
+      "path": "chapters/chapter-08/listing-009.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        257,
+        273
+      ],
+      "bytes": 441,
+      "sha256": "ac3987d512c708dfe13b8b06ed56203519d239092a6991c588ee0ba54145dc60",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 10,
+      "path": "chapters/chapter-08/listing-010.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        285,
+        305
+      ],
+      "bytes": 447,
+      "sha256": "18b4265a4218f786e897d57a473c34cf8d8ba298dd3968386f65fa3fcf6c58ae",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 11,
+      "path": "chapters/chapter-08/listing-011.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        319,
+        323
+      ],
+      "bytes": 178,
+      "sha256": "d451333ecc3432cfe1911b35a1579f6929ab1c52085678fe0a4526a76bf7b8ee",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 12,
+      "path": "chapters/chapter-08/listing-012.js",
+      "language": "js",
+      "section": "Copy",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        335,
+        341
+      ],
+      "bytes": 194,
+      "sha256": "2be39503a516bf0cf78e6a5087a44e4e02163cf84f4f51f5ffa2448df0de3aa8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 8,
+      "listing": 13,
+      "path": "chapters/chapter-08/listing-013.js",
+      "language": "js",
+      "section": "Secrets must be managed deliberately",
+      "source": "manuscript/part-03-security-and-clients/chapter-08-authentication-passwords-tokens-and-authorisation.md",
+      "source_lines": [
+        469,
+        469
+      ],
+      "bytes": 41,
+      "sha256": "14c00810c1b34633d830a6e85cd181bfdfc3bed5d2db593d8ea3530675db84f0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 1,
+      "path": "chapters/chapter-09/listing-001.txt",
+      "language": "text",
+      "section": "Vue 3 and Vite project shape",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        98,
+        115
+      ],
+      "bytes": 263,
+      "sha256": "ea4880e9165fbdc60c5028c3558b7eb2ea94af09b72c8001445a2f2f62cc3322",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 2,
+      "path": "chapters/chapter-09/listing-002.vue",
+      "language": "vue",
+      "section": "Components, props, and events",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        127,
+        146
+      ],
+      "bytes": 371,
+      "sha256": "791effe2e4d5c2d073594f352894eb61d356a430366a401bc317b3489dbd0051",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 3,
+      "path": "chapters/chapter-09/listing-003.js",
+      "language": "js",
+      "section": "Reactive state and local state",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        158,
+        162
+      ],
+      "bytes": 107,
+      "sha256": "294b17bc837520fd554616b24390f591c15ddbbf6ddc195b6fd28010df69b9fb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 4,
+      "path": "chapters/chapter-09/listing-004.js",
+      "language": "js",
+      "section": "Fetching API data",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        176,
+        198
+      ],
+      "bytes": 639,
+      "sha256": "840534dad98a68324362b8d25e39356f7d4ba0824238a550dc7cb1ebbbde717b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 5,
+      "path": "chapters/chapter-09/listing-005.vue",
+      "language": "vue",
+      "section": "Loading, empty, and error states",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        217,
+        256
+      ],
+      "bytes": 892,
+      "sha256": "398b59c48d267c8cb27deda8d9de85d524977384cf72bda0f8c08b9077b07c34",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 6,
+      "path": "chapters/chapter-09/listing-006.js",
+      "language": "js",
+      "section": "API modules keep requests consistent",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        266,
+        284
+      ],
+      "bytes": 414,
+      "sha256": "ce881131e28f6640ad69dad5a7bf7be107f64e3eeb41af35f41fb024a22ab987",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 7,
+      "path": "chapters/chapter-09/listing-007.js",
+      "language": "js",
+      "section": "Routing and views",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        294,
+        309
+      ],
+      "bytes": 650,
+      "sha256": "2966956deebb07851eec33c7810cb1ed855a83c59169c4f05005cd44e1fd44ac",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 8,
+      "path": "chapters/chapter-09/listing-008.vue",
+      "language": "vue",
+      "section": "Routing and views",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        317,
+        350
+      ],
+      "bytes": 786,
+      "sha256": "441f7c77afe88e965c316d7c2d42da3a1910dd835895c89b3d0ea736ac6249c8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 9,
+      "path": "chapters/chapter-09/listing-009.vue",
+      "language": "vue",
+      "section": "Forms and submission",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        360,
+        405
+      ],
+      "bytes": 1179,
+      "sha256": "0c22c5655e5d5cb5eef10bcd1a54794cedd749cd8f06a75d05f693ae5f64518b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 10,
+      "path": "chapters/chapter-09/listing-010.js",
+      "language": "js",
+      "section": "Pinia and client-side authentication state",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        419,
+        441
+      ],
+      "bytes": 518,
+      "sha256": "b6527033bfcff3b25807ea9ab96a734aa3a829759250b87a03c744d0f1cf6d19",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 11,
+      "path": "chapters/chapter-09/listing-011.vue",
+      "language": "vue",
+      "section": "Creating an article",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        455,
+        510
+      ],
+      "bytes": 1342,
+      "sha256": "4a70a441c6e27da90fc1b913047d572e5ae987db88d06f545a17201da8a2aae8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 12,
+      "path": "chapters/chapter-09/listing-012.txt",
+      "language": "text",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        555,
+        558
+      ],
+      "bytes": 94,
+      "sha256": "70d8fd79d9749ceb75020b21fa91e7ba1e21876130649943da6949287798a0d8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 13,
+      "path": "chapters/chapter-09/listing-013.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        564,
+        571
+      ],
+      "bytes": 124,
+      "sha256": "480c7b4f739f3f8cdba5753630392a6eeb72d7cfc8fea0183d3d2dd21c1667a8",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 14,
+      "path": "chapters/chapter-09/listing-014.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        579,
+        586
+      ],
+      "bytes": 183,
+      "sha256": "c767560858bdc7fdb344f4205fe6e19235b0305fe7f947680c7dfb3e6980a6bd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 15,
+      "path": "chapters/chapter-09/listing-015.vue",
+      "language": "vue",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        592,
+        605
+      ],
+      "bytes": 461,
+      "sha256": "b74e35293893fe2530613cd56d6476937377a8f94fa29519c5edf146a9b923fe",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 16,
+      "path": "chapters/chapter-09/listing-016.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        615,
+        633
+      ],
+      "bytes": 410,
+      "sha256": "b9d7dbea252fce11ce750225388f3225d27f6876deabdd9db7372dfbe45d580e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 17,
+      "path": "chapters/chapter-09/listing-017.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        641,
+        649
+      ],
+      "bytes": 214,
+      "sha256": "ca2e58f45f0eb872b577c35ca2f9ef4d5650540d281b6924aa5bd46cb7681352",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 9,
+      "listing": 18,
+      "path": "chapters/chapter-09/listing-018.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-09-building-a-single-page-application-client.md",
+      "source_lines": [
+        657,
+        660
+      ],
+      "bytes": 114,
+      "sha256": "cbe71dad928096f588a0b459a35ddf5a11036c9319949c76ffb394f18bfe8dfa",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 1,
+      "path": "chapters/chapter-10/listing-001.http",
+      "language": "http",
+      "section": "Why This Topic Matters",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        18,
+        22
+      ],
+      "bytes": 120,
+      "sha256": "a19baebbdc439fcd923c15029bdd59ecb9d8cf91c27a06d842c5d48e6b4dc5c3",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 2,
+      "path": "chapters/chapter-10/listing-002.json",
+      "language": "json",
+      "section": "Related resources: authors, comments, and categories",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        124,
+        131
+      ],
+      "bytes": 108,
+      "sha256": "75dc2cdc8ec24f0d99c608d8bce7170afe371938775aa323d8eaa1f1d700db7f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 3,
+      "path": "chapters/chapter-10/listing-003.http",
+      "language": "http",
+      "section": "Nested routes versus top-level routes",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        145,
+        146
+      ],
+      "bytes": 67,
+      "sha256": "c714aa3c67aab24f6b56c82e0d4e74de629f2428d0007586f1307b1d0a26cc63",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 4,
+      "path": "chapters/chapter-10/listing-004.http",
+      "language": "http",
+      "section": "Nested routes versus top-level routes",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        154,
+        156
+      ],
+      "bytes": 100,
+      "sha256": "3e727aa9497116ffd98e32712e2ef0c9ac8a4c35b24ce45e6f14a9524ccc37c2",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 5,
+      "path": "chapters/chapter-10/listing-005.http",
+      "language": "http",
+      "section": "Pagination prevents unbounded responses",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        180,
+        180
+      ],
+      "bytes": 40,
+      "sha256": "e64ba51fcb90379362a3f0565f1aea28867f868b2ad04628a921395b495c8a3b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 6,
+      "path": "chapters/chapter-10/listing-006.http",
+      "language": "http",
+      "section": "Pagination prevents unbounded responses",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        188,
+        188
+      ],
+      "bytes": 57,
+      "sha256": "40f9f8ee35c83ca4dd4522a4a02ac5d59c5baf89cee7fa845d5b32212a1a5eb6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 7,
+      "path": "chapters/chapter-10/listing-007.js",
+      "language": "js",
+      "section": "Pagination prevents unbounded responses",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        196,
+        212
+      ],
+      "bytes": 464,
+      "sha256": "73807fd6dcc3939686d8fb7d735bdbdbebb23c7f6b5a2c04327650682562772b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 8,
+      "path": "chapters/chapter-10/listing-008.json",
+      "language": "json",
+      "section": "Pagination prevents unbounded responses",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        220,
+        234
+      ],
+      "bytes": 308,
+      "sha256": "e90c77b7d7766bbf584615cccb6df8ea172f36808b5d1caba9316c228415cffa",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 9,
+      "path": "chapters/chapter-10/listing-009.http",
+      "language": "http",
+      "section": "Filtering expresses intentional query choices",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        244,
+        244
+      ],
+      "bytes": 67,
+      "sha256": "da3abba0e451da25df909766634bb9914386a848fd3a0bea9080162e00ae182a",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 10,
+      "path": "chapters/chapter-10/listing-010.http",
+      "language": "http",
+      "section": "Sorting needs allow-lists",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        262,
+        262
+      ],
+      "bytes": 42,
+      "sha256": "9ae418b1763b37be15577659130c97052a9fc4b82a8f4899bed99103554ce13e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 11,
+      "path": "chapters/chapter-10/listing-011.http",
+      "language": "http",
+      "section": "Sorting needs allow-lists",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        268,
+        268
+      ],
+      "bytes": 51,
+      "sha256": "8a6af7fddc897a45c7500f3f610a992dece508b20828e0078dae3616f83b6ee6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 12,
+      "path": "chapters/chapter-10/listing-012.js",
+      "language": "js",
+      "section": "Sorting needs allow-lists",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        274,
+        284
+      ],
+      "bytes": 312,
+      "sha256": "9c74b542e1a871f1e06f5f25feb9b97ffd9cf9d0951ae36ba905629ebbaba377",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 13,
+      "path": "chapters/chapter-10/listing-013.http",
+      "language": "http",
+      "section": "Search is not the same as filtering",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        294,
+        294
+      ],
+      "bytes": 45,
+      "sha256": "fce7b0088d889936c707ed72f16d2853db987272d5a15660293d8b0f84b42da6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 14,
+      "path": "chapters/chapter-10/listing-014.http",
+      "language": "http",
+      "section": "Search is not the same as filtering",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        300,
+        300
+      ],
+      "bytes": 43,
+      "sha256": "65bdd0894048d778fb697a664831c4e54b32e8123caf469ff8db345147ea6134",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 15,
+      "path": "chapters/chapter-10/listing-015.http",
+      "language": "http",
+      "section": "File uploads: concept before package details",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        324,
+        325
+      ],
+      "bytes": 71,
+      "sha256": "eb9f3f6fec27c2ab80a173c6985ccd82643141c1be99cc57a4dfe253d52c745e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 16,
+      "path": "chapters/chapter-10/listing-016.json",
+      "language": "json",
+      "section": "Store metadata, not internal paths",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        360,
+        371
+      ],
+      "bytes": 263,
+      "sha256": "bf09702b90ea5e150353fe2ebcdcef589e95a1fb50ff54a240d94b8f485a7332",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 17,
+      "path": "chapters/chapter-10/listing-017.json",
+      "language": "json",
+      "section": "Hypermedia and pragmatic links",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        383,
+        400
+      ],
+      "bytes": 418,
+      "sha256": "97199a39f727008f2bf0f2be3ff599795151be21f4d169bd9bd0f4fa675bc875",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 18,
+      "path": "chapters/chapter-10/listing-018.http",
+      "language": "http",
+      "section": "Analytics endpoints as a preview",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        443,
+        444
+      ],
+      "bytes": 111,
+      "sha256": "fc2bb49890ee41d096872417833d17d5665636d9ccbd1327c7fd35aa3599f204",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 19,
+      "path": "chapters/chapter-10/listing-019.http",
+      "language": "http",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        460,
+        467
+      ],
+      "bytes": 315,
+      "sha256": "0d861f16dce7e5b190e2a5e7cab92d0de5a0633e9a7f730f65c5f11efd4dd748",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 20,
+      "path": "chapters/chapter-10/listing-020.json",
+      "language": "json",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        473,
+        498
+      ],
+      "bytes": 687,
+      "sha256": "75f4f0b58fac189c38e211627c765ed66620cbc78add719efb1b000f016331f7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 21,
+      "path": "chapters/chapter-10/listing-021.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        512,
+        536
+      ],
+      "bytes": 868,
+      "sha256": "7c194dbbacf913b0b62648a3878000b3aeee91a5c3b6f42dda208c3828f94836",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 22,
+      "path": "chapters/chapter-10/listing-022.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        544,
+        552
+      ],
+      "bytes": 232,
+      "sha256": "cc3aede78b4fbecc1458e62e3767915eabd70cce4ba844f184501dca6f0ac472",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 23,
+      "path": "chapters/chapter-10/listing-023.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        560,
+        566
+      ],
+      "bytes": 202,
+      "sha256": "d5f8ca5d6e634c73fc7b8c5f3b7f0015de16517e8e8caa67a52393d6f2ce0001",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 10,
+      "listing": 24,
+      "path": "chapters/chapter-10/listing-024.js",
+      "language": "js",
+      "section": "Copy → Run → Inspect → Modify → Explain",
+      "source": "manuscript/part-03-security-and-clients/chapter-10-advanced-resources-relationships-files-search-and-hypermedia.md",
+      "source_lines": [
+        578,
+        580
+      ],
+      "bytes": 218,
+      "sha256": "1cacb69dd7d444542ea069060c7a47c4616a97b8011eeae9c88bb4b8a5b97617",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 1,
+      "path": "chapters/chapter-11/listing-001.js",
+      "language": "js",
+      "section": "Testing one endpoint: the pattern",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        121,
+        152
+      ],
+      "bytes": 938,
+      "sha256": "287e6ebc26f12c49d6e79fe5f960d5ac0f81cf2fe9465698a8a2d5e1fc474be0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 2,
+      "path": "chapters/chapter-11/listing-002.js",
+      "language": "js",
+      "section": "Testing happy paths and sad paths",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        164,
+        181
+      ],
+      "bytes": 611,
+      "sha256": "e14f1602449a67b3b24a5dcaf639c522f51bb1071495e6251d178e8064ee3ccc",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 3,
+      "path": "chapters/chapter-11/listing-003.js",
+      "language": "js",
+      "section": "Testing happy paths and sad paths",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        187,
+        222
+      ],
+      "bytes": 1198,
+      "sha256": "81bedc618935cac049c62d3f4fc39b12aef88efbed9bdecefc13850cac17a7ee",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 4,
+      "path": "chapters/chapter-11/listing-004.js",
+      "language": "js",
+      "section": "Testing the database: fixtures, isolation, and cleanup",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        263,
+        274
+      ],
+      "bytes": 506,
+      "sha256": "8771c2dd8ca431c7c89d6d6b5812bb36add5301a1a5e06381798f8a0abe6806f",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 5,
+      "path": "chapters/chapter-11/listing-005.js",
+      "language": "js",
+      "section": "Testing file uploads",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        310,
+        322
+      ],
+      "bytes": 598,
+      "sha256": "7017554f6d5b8996f9c46f3bbf64a7ca1e1073cb3e68206077befe5d225deb65",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 6,
+      "path": "chapters/chapter-11/listing-006.js",
+      "language": "js",
+      "section": "Testing hypermedia links",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        332,
+        340
+      ],
+      "bytes": 404,
+      "sha256": "2ac39021be2eb343041392963c014de35fc01ab2a6e6c8989364d11d4f591a1b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 7,
+      "path": "chapters/chapter-11/listing-007.js",
+      "language": "js",
+      "section": "Testing pagination, filtering, and sorting",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        360,
+        373
+      ],
+      "bytes": 518,
+      "sha256": "3948ebf5cb52396e38cebe36d2754083cecbab30275513017b04da0a6b5daabb",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 8,
+      "path": "chapters/chapter-11/listing-008.js",
+      "language": "js",
+      "section": "Error response consistency",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        393,
+        404
+      ],
+      "bytes": 478,
+      "sha256": "03f93ef549d3682e3c5f69e6a6f904cc469818290aa73cafa9a9dbe61079a01d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 9,
+      "path": "chapters/chapter-11/listing-009.js",
+      "language": "js",
+      "section": "Testing count, not only existence",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        414,
+        418
+      ],
+      "bytes": 206,
+      "sha256": "09c2d3a4a5525e0c9e72c56728e0a841af75226770252c9c23da1e7f61932a7b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 10,
+      "path": "chapters/chapter-11/listing-010.js",
+      "language": "js",
+      "section": "Worked Example: ArticleHub",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        432,
+        615
+      ],
+      "bytes": 5550,
+      "sha256": "71a089098773ff253c7793015c1d8ca8c817cca0ab5a8e68188ed2480084c5e6",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 11,
+      "path": "chapters/chapter-11/listing-011.js",
+      "language": "js",
+      "section": "Starting the test server",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        627,
+        631
+      ],
+      "bytes": 139,
+      "sha256": "fe401e6aca94231e43b1f6fd174144d9b2e0c6100279d447342d4f54d0ab99dd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 12,
+      "path": "chapters/chapter-11/listing-012.js",
+      "language": "js",
+      "section": "Seed and cleanup",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        643,
+        651
+      ],
+      "bytes": 254,
+      "sha256": "96568b40d1ae646ba13eb85c7f9d12ae6059058fa417ea3a6f227b052ebab3ed",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 13,
+      "path": "chapters/chapter-11/listing-013.js",
+      "language": "js",
+      "section": "Asserting the response",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        661,
+        665
+      ],
+      "bytes": 230,
+      "sha256": "6c5910eb070e05886b9c423e8476e6bf96f441439302aa98ca66248a6a4cb93d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 11,
+      "listing": 14,
+      "path": "chapters/chapter-11/listing-014.js",
+      "language": "js",
+      "section": "Testing authorisation boundaries",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-11-testing-apis-automated-tests-and-continuous-confidence.md",
+      "source_lines": [
+        675,
+        681
+      ],
+      "bytes": 223,
+      "sha256": "da7b82492d307cf9dd3c697d2f8dca6077ee512ad8e2bea349f7e81abe8f54cd",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 1,
+      "path": "chapters/chapter-12/listing-001.graphql",
+      "language": "graphql",
+      "section": "Comparing REST with alternatives: GraphQL, gRPC, and beyond",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        99,
+        105
+      ],
+      "bytes": 106,
+      "sha256": "53818aa227000fa96068269b383f1840a8c1b368382a088d676749847a907288",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 2,
+      "path": "chapters/chapter-12/listing-002.txt",
+      "language": "text",
+      "section": "Deployment: from laptop to production",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        147,
+        151
+      ],
+      "bytes": 295,
+      "sha256": "985539ca6e8cd25cc9c1dd55e0cc18fa001b95ce3567fb527872954341f2f5ce",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 3,
+      "path": "chapters/chapter-12/listing-003.dockerfile",
+      "language": "dockerfile",
+      "section": "Containers and environment consistency",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        165,
+        173
+      ],
+      "bytes": 166,
+      "sha256": "4cb6faec6b4a624d59f3675c02bd323907e94c1b94a6e0716009680a5f03f764",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 4,
+      "path": "chapters/chapter-12/listing-004.http",
+      "language": "http",
+      "section": "API gateways and rate-limiting",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        228,
+        232
+      ],
+      "bytes": 119,
+      "sha256": "22bf1d54f49981da9de4266ada7e2f4fe4651088435c41efdc17d332fc95f11d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 5,
+      "path": "chapters/chapter-12/listing-005.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        345,
+        361
+      ],
+      "bytes": 378,
+      "sha256": "656db2321d8e925848f2a2e39983b751bebbb7c0d88d0044e4933aaa76828740",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 6,
+      "path": "chapters/chapter-12/listing-006.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        369,
+        390
+      ],
+      "bytes": 442,
+      "sha256": "321da59a2e00331b3775b9286e374067bfcf8a030a92e970e923d98669aca833",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": 12,
+      "listing": 7,
+      "path": "chapters/chapter-12/listing-007.js",
+      "language": "js",
+      "section": "Annotated Code or Design Walkthrough",
+      "source": "manuscript/part-04-production-and-synthesis/chapter-12-the-complete-api-evaluation-deployment-and-future-directions.md",
+      "source_lines": [
+        398,
+        424
+      ],
+      "bytes": 716,
+      "sha256": "d3cc9c32f3924e7b8a70c261f177081e524bb144b683f50aa8debf8b9d731765",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 1,
+      "path": "appendices/appendix-a/listing-001.sh",
+      "language": "bash",
+      "section": "macOS and Ubuntu",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        33,
+        42
+      ],
+      "bytes": 247,
+      "sha256": "bad4c92f5d361f3e4efb9ce66fa3fb033f8f0322e0c522ce88e5026e73f22dee",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 2,
+      "path": "appendices/appendix-a/listing-002.ps1",
+      "language": "powershell",
+      "section": "Windows",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        54,
+        55
+      ],
+      "bytes": 26,
+      "sha256": "a1357db7b96c933ca99ffee5f10952bbab29796e35ec162aa2fdcc1ab9ee97c5",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 3,
+      "path": "appendices/appendix-a/listing-003.sh",
+      "language": "bash",
+      "section": "Verify Node.js",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        61,
+        62
+      ],
+      "bytes": 79,
+      "sha256": "831a5118b360b6ead8657e5ffdefc20040781c4da583e1e69103fbdc3dc8933b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 4,
+      "path": "appendices/appendix-a/listing-004.yaml",
+      "language": "yaml",
+      "section": "Option A: Docker (recommended)",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        74,
+        94
+      ],
+      "bytes": 471,
+      "sha256": "b0435a24a87b16a5bf91b0d308f26d0fddfb6a24603af38deee32d1cc67a505d",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 5,
+      "path": "appendices/appendix-a/listing-005.sh",
+      "language": "bash",
+      "section": "Option A: Docker (recommended)",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        100,
+        100
+      ],
+      "bytes": 21,
+      "sha256": "c6db98eb076a75897f79e4129c4c30806e44a44975707955556662b7920f92c4",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 6,
+      "path": "appendices/appendix-a/listing-006.sh",
+      "language": "bash",
+      "section": "Option A: Docker (recommended)",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        108,
+        108
+      ],
+      "bytes": 20,
+      "sha256": "0a755f4fd62e8d45f7c2318171eefed89d85426b38f47ce16c1558d0e4967acf",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 7,
+      "path": "appendices/appendix-a/listing-007.sh",
+      "language": "bash",
+      "section": "Option A: Docker (recommended)",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        114,
+        115
+      ],
+      "bytes": 44,
+      "sha256": "2d59d5e3963863886e75f7ecb983a7ac2a9c1ab4101234743d05c70162317ff7",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 8,
+      "path": "appendices/appendix-a/listing-008.sh",
+      "language": "bash",
+      "section": "Ubuntu",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        123,
+        125
+      ],
+      "bytes": 81,
+      "sha256": "8f074f33485ec97ba67e1bddb9f20c670f3c8c97bae32ef9d5ff3fb5c93b4ad1",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 9,
+      "path": "appendices/appendix-a/listing-009.sh",
+      "language": "bash",
+      "section": "macOS",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        131,
+        132
+      ],
+      "bytes": 53,
+      "sha256": "ee9d60f87a0b8c28e3d67ca9af4fffe64478d650e41bff783121f76b3a83aa95",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 10,
+      "path": "appendices/appendix-a/listing-010.sql",
+      "language": "sql",
+      "section": "Windows",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        142,
+        145
+      ],
+      "bytes": 192,
+      "sha256": "7c31bfde61dc241c2066422fec82a49dcfe60870abba76b44fe352ad6010b24e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 11,
+      "path": "appendices/appendix-a/listing-011.sh",
+      "language": "bash",
+      "section": "Verify MySQL",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        151,
+        151
+      ],
+      "bytes": 54,
+      "sha256": "6fba1d5bd8209befe6ae334e8153c5777ca16ee005583872d99d215838d7183e",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 12,
+      "path": "appendices/appendix-a/listing-012.env",
+      "language": "env",
+      "section": "Environment Variables",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        161,
+        175
+      ],
+      "bytes": 311,
+      "sha256": "b11f6b782138e22e9efd42533698382b63b025f8784e193310a6fa59ba66e8c0",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 13,
+      "path": "appendices/appendix-a/listing-013.sh",
+      "language": "bash",
+      "section": "Environment Variables",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        181,
+        181
+      ],
+      "bytes": 26,
+      "sha256": "fe9a6bb1108a46b6d3cd87d69ddce7835e4087d9ce9847fa0345fafaae1acae5",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 14,
+      "path": "appendices/appendix-a/listing-014.sh",
+      "language": "bash",
+      "section": "Project Initialisation",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        202,
+        206
+      ],
+      "bytes": 157,
+      "sha256": "e282a1d6ed2c8f24bb882560c0746ebbc750c0fe9e912650aed08d7a1b081cde",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 15,
+      "path": "appendices/appendix-a/listing-015.json",
+      "language": "json",
+      "section": "Project Initialisation",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        212,
+        215
+      ],
+      "bytes": 79,
+      "sha256": "8188ee21c86179c24724057aba0ff0fa6fe3fd8fb2a45e5c469974543344597b",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 16,
+      "path": "appendices/appendix-a/listing-016.yaml",
+      "language": "yaml",
+      "section": "Docker port conflict",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        237,
+        238
+      ],
+      "bytes": 23,
+      "sha256": "b0c57fba2889dcfe96f5ecccadcf17857fdb7f96009609affd405a5322abe340",
+      "book_chapter_order_match": true
+    },
+    {
+      "chapter": "A",
+      "listing": 17,
+      "path": "appendices/appendix-a/listing-017.sh",
+      "language": "bash",
+      "section": "\"ER_NOT_SUPPORTED_AUTH_MODE\" with MySQL 8.4",
+      "source": "manuscript/appendices/appendix-a-setting-up-your-development-environment.md",
+      "source_lines": [
+        252,
+        252
+      ],
+      "bytes": 26,
+      "sha256": "d2edbd1d05766971cd668bb867f41f84822338a3656099fe493ee0e1df2bdcae",
+      "book_chapter_order_match": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Article:
+  type: object
+  required: [id, title, body, authorName]
+  properties:
+    id:
+      type: integer
+    title:
+      type: string
+    body:
+      type: string
+    authorName:
+      type: string

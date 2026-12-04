@@ -1,0 +1,6 @@
+/articles/{id}:
+  get:
+    parameters:
+      - name: id
+        in: path
+        required: true

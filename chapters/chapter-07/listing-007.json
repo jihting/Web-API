@@ -1,0 +1,7 @@
+{
+  "title": "A short article",
+  "body": "Example body",
+  "authorName": "Nora Ahmed",
+  "status": "draft",
+  "isAdmin": true
+}

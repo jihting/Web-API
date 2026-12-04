@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "INVALID_REQUEST_BODY",
+    "message": "The request body contains invalid fields.",
+    "details": [
+      { "field": "title", "issue": "Title is required." },
+      { "field": "categoryId", "issue": "Category must be a number." }
+    ]
+  }
+}

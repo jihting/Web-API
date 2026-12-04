@@ -1,0 +1,7 @@
+query {
+  article(id: 42) {
+    title
+    author { name }
+    comments(limit: 5) { body createdAt }
+  }
+}

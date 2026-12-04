@@ -1,0 +1,4 @@
+post:
+  summary: Create an article
+  requestBody:
+    required: true

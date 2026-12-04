@@ -1,0 +1,4 @@
+/getAllArticles
+/createNewArticle
+/updateArticleTitle
+/deleteCommentNow

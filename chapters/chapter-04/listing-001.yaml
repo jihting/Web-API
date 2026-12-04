@@ -1,0 +1,13 @@
+openapi: 3.1.0
+info:
+  title: ArticleHub API
+  version: 0.1.0
+servers:
+  - url: https://api.example.test
+paths:
+  /articles:
+    get:
+      summary: List articles
+      responses:
+        '200':
+          description: Articles returned

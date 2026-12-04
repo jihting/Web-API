@@ -1,0 +1,5 @@
+GET    /api/v1/articles
+POST   /api/v1/articles
+GET    /api/v1/articles/17
+PATCH  /api/v1/articles/17
+DELETE /api/v1/articles/17

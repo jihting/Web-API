@@ -1,0 +1,5 @@
+servers:
+  - url: https://api.articlehub.example/v1
+    description: Production API
+  - url: http://localhost:3000
+    description: Local development server

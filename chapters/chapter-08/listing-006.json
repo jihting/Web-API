@@ -1,0 +1,8 @@
+{
+  "token": "eyJhbGciOi...",
+  "user": {
+    "id": 42,
+    "displayName": "Nora Ahmed",
+    "role": "author"
+  }
+}

@@ -1,0 +1,5 @@
+Developer pushes code → CI runs tests and linting
+→ CI builds a Docker image → CI pushes image to a registry
+→ Deployment pulls the new image → Deployment runs database migrations
+→ Deployment starts the new container → Health check confirms readiness
+→ Old container is stopped

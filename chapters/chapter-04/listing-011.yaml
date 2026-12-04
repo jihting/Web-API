@@ -1,0 +1,5 @@
+responses:
+  '201':
+    description: Article created
+  '400':
+    description: Invalid request body

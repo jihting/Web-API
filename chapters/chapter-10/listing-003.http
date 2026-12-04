@@ -1,0 +1,2 @@
+GET /api/v1/articles/42/comments
+POST /api/v1/articles/42/comments

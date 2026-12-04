@@ -1,0 +1,7 @@
+NewArticle:
+  required: [title, body, authorName]
+Article:
+  allOf:
+    - $ref: '#/components/schemas/NewArticle'
+    - type: object
+      required: [id]

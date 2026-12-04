@@ -1,0 +1,9 @@
+paths:
+  /articles:
+    get:
+      summary: List articles
+    post:
+      summary: Create an article
+  /articles/{id}:
+    get:
+      summary: Get one article

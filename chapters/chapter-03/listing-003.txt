@@ -1,0 +1,4 @@
+/articles
+/articles/{articleId}
+/articles/{articleId}/comments
+/articles/{articleId}/comments/{commentId}

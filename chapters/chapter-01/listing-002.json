@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Designing Useful APIs",
+    "summary": "A short introduction to API design.",
+    "author": "Nora Ahmed"
+  },
+  {
+    "id": 2,
+    "title": "Why Status Codes Matter",
+    "summary": "How HTTP responses communicate meaning.",
+    "author": "Elliot Smith"
+  }
+]

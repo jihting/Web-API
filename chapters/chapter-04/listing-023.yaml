@@ -1,0 +1,6 @@
+/articles:
+  get:
+    summary: List articles
+    responses:
+      '200':
+        description: Articles returned

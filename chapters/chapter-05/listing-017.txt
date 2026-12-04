@@ -1,0 +1,8 @@
+src/
+  app.js
+  routes/
+    articleRoutes.js
+  controllers/
+    articleController.js
+  models/
+    articleModel.js

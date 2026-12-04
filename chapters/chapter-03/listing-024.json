@@ -1,0 +1,11 @@
+{
+  "data": [
+    { "id": 42, "title": "Designing Predictable APIs" }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "totalItems": 37,
+    "totalPages": 4
+  }
+}

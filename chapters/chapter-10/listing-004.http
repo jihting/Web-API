@@ -1,0 +1,3 @@
+GET /api/v1/comments/99
+PATCH /api/v1/comments/99
+GET /api/v1/comments?articleId=42&status=approved
